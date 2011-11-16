@@ -8,5 +8,5 @@ The look and feel of Waterbear differs from Scratch, which is implemented in Squ
 
 Waterbear is pre-alpha software, very raw, and in constant flux right now.
 
-For more information of terminology used in the Waterbear project see the: [Glossary](github.com/waterbearlang/waterbear/wiki/Glossary)    
-Interested in the reasoning behyind the block-nature of the interface, see [Why Blocks?](github.com/waterbearlang/waterbear/wiki/Why-Blocks%3F)
+For more information of terminology used in the Waterbear project see the: [Glossary](http://github.com/waterbearlang/waterbear/wiki/Glossary)    
+Interested in the reasoning behyind the block-nature of the interface, see [Why Blocks?](http://github.com/waterbearlang/waterbear/wiki/Why-Blocks%3F)
