@@ -14,20 +14,24 @@ The accordion section on the left where blocks are listed and can be dragged fro
 In the Javascript version (and potentially others), the area where graphics scripts display their output, and listen for input.
 
 ## Trigger: 
-An event handler start block. These behave similarly to containers without the visual containment, and have no tab for attaching to a previous block, since they are always (and only) the first block in a script. Block groups that do not start with a trigger will not be executed.
-![Sample Trigger Block](https://github.com/TechplexEngineer/waterbear/raw/master/docs/trigger.jpg)
+An event handler start block. These behave similarly to containers without the visual containment, and have no tab for attaching to a previous block, since they are always (and only) the first block in a script. Block groups that do not start with a trigger will not be executed.    
+![Sample Trigger Block](http://blake.metheus.org/techwizworld/img/hosted/Blocks/trigger.jpg)
 
 ## Steps: 
-Sequential blocks, particularly simple blocks which are not containers, triggers, or value blocks.
+Sequential blocks, particularly simple blocks which are not containers, triggers, or value blocks.    
 ![Sample Step Block](https://github.com/TechplexEngineer/waterbear/raw/master/docs/step.jpg)
+
 ## Containers: 
-Blocks which contain one or more groups of other blocks, used for conditionals, loops, and other flow control.
+Blocks which contain one or more groups of other blocks, used for conditionals, loops, and other flow control.    
+![Example Container Block](http://blake.metheus.org/techwizworld/img/hosted/Blocks/ContainerBlock.JPG)
 
 ## Value blocks: 
-Blocks which return a value, used as arguments to other blocks. Value blocks are strongly typed and fit into colour-coded sockets (or the Any socket which can take any type of value block).
+Blocks which return a value, used as arguments to other blocks. Value blocks are strongly typed and fit into colour-coded sockets (or the Any socket which can take any type of value block).    
+![Example Value Block](http://blake.metheus.org/techwizworld/img/hosted/Blocks/ValueBlock.JPG)
 
 ## Socket:
-A placeholder for a value block, can also have values typed in directly (except Any blocks). Some sockets are selection lists when they don't contain a value block rather than text entry fields.
+A placeholder for a value block, can also have values typed in directly (except Any blocks). Some sockets are selection lists when they don't contain a value block rather than text entry fields.    
+![Example Step with socket](http://blake.metheus.org/techwizworld/img/hosted/Blocks/StepWSocket.JPG)
 
 ## Tab: 
 A UI affordance at the top of a block for snapping together with the slots of other blocks. A block can have zero (trigger, value) or one tabs.
