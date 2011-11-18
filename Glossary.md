@@ -15,11 +15,11 @@ In the Javascript version (and potentially others), the area where graphics scri
 
 ## Trigger: 
 An event handler start block. These behave similarly to containers without the visual containment, and have no tab for attaching to a previous block, since they are always (and only) the first block in a script. Block groups that do not start with a trigger will not be executed.
-![Sample Trigger Block](https://github.com/TechplexEngineer/waterbear/raw/javaOnly/docs/trigger.jpg)
+![Sample Trigger Block](https://github.com/TechplexEngineer/waterbear/raw/master/docs/trigger.jpg)
 
 ## Steps: 
 Sequential blocks, particularly simple blocks which are not containers, triggers, or value blocks.
-![Sample Step Block](https://github.com/TechplexEngineer/waterbear/blob/javaOnly/docs/step.jpg)
+![Sample Step Block](https://github.com/TechplexEngineer/waterbear/raw/master/docs/step.jpg)
 ## Containers: 
 Blocks which contain one or more groups of other blocks, used for conditionals, loops, and other flow control.
 
