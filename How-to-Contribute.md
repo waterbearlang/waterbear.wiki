@@ -1,6 +1,6 @@
 ## Start work on Waterbear
 
-1. Fork on github (Fork Button)
+1. Fork on github ![(Fork Button)](https://github.com/waterbearlang/waterbear/raw/resources/img/fork.jpg)
 2. Clone to computer ($ git clone git@github.com:[your_github_username]/waterbear.git)
 3. Configure remote upstream
 
