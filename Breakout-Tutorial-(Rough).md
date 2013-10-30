@@ -4,20 +4,20 @@ This is a rough work in progress at the moment that is neither complete nor fina
 Table of Contents
 
 1. Getting Started/Making the paddle
-   1. Explaining Sprites
-   1. The main loop and drawing objects
-   1. Getting user input and using messages
+  1. Explaining Sprites
+  1. The main loop and drawing objects
+  1. Getting user input and using messages
 2. Adding the ball
-   1. Using bounce
-   1. Using direction and speed
+  1. Using bounce
+  1. Using direction and speed
 3. Make the ball bounce off the paddle
-   1. Collision detection
+  1. Collision detection
 4. Adding the blocks
-   a) Using arrays
+  a) Using arrays
 5. Adding points and lives
-   a) Custom variables
+  a) Custom variables
 6. Adding sounds
-   a) Sound blocks
+  a) Sound blocks
 
 1)
 Getting Started
