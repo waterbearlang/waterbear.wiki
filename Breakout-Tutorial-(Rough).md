@@ -3,10 +3,10 @@ This is a rough work in progress at the moment that is neither complete nor fina
 
 Table of Contents
 
-1. Getting Started/Making the paddle
-  1. Explaining Sprites
-  1. The main loop and drawing objects
-  1. Getting user input and using messages
+1. [Getting Started / Making the paddle](#getting-started-making)
+  1. [Explaining Sprites](#explaining-sprites)
+  1. [The main loop and drawing objects](#the-main-loop)
+  1. [Getting user input and using messages](#getting-user-input)
 2. Adding the ball
   1. Using bounce
   1. Using direction and speed
