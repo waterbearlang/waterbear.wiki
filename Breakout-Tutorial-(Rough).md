@@ -3,7 +3,7 @@ This is a rough work in progress at the moment that is neither complete nor fina
 
 **Table of Contents**
 
-1. [Getting Started / Making the paddle][getting-started-making]
+1. [Getting Started / Making the paddle]( #getting-started-making)
   1. [Explaining Sprites][explaining-sprites]
   1. [The main loop and drawing objects][the-main-loop-and-drawing-objects]
   1. [Getting user input and using messages][getting-user-input-and-using-messages]
