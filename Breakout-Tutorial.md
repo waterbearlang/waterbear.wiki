@@ -3,21 +3,21 @@ This is a rough work in progress at the moment that is neither complete nor fina
 
 **Table of Contents**
 
-1. [Getting Started / Making the paddle](breakout-tutorial#getting-started)
-  1. [Explaining Sprites][explaining-sprites]
-  1. [The main loop and drawing objects][the-main-loop-and-drawing-objects]
-  1. [Getting user input and using messages][getting-user-input-and-using-messages]
-2. [Adding the ball][adding-the-ball]
-  1. [Using bounce][using-bounce]
-  1. [Using direction and speed][using-direction-and-speed]
-3. [Make the ball bounce off the paddle][make-the-ball-bounce-off-the-paddle]
-  1. [Collision detection][collision-detection]
-4. [Adding the blocks][adding-the-blocks]
-  1. [Using arrays][using-arrays]
-5. [Adding points and lives][adding-points-and-lives]
-  1. [Custom variables][custom-variables]
-6. [Adding sounds][adding-sounds]
-  1. [Sound blocks][sound-blocks]
+1. [Getting Started / Making the paddle](Breakout-Tutorial#getting-started)
+  1. [Explaining Sprites](Breakout-Tutorial#explaining-sprites)
+  1. [The main loop and drawing objects](Breakout-Tutorial#the-main-loop-and-drawing-objects)
+  1. [Getting user input and using messages](Breakout-Tutorial#getting-user-input-and-using-messages)
+2. [Adding the ball](Breakout-Tutorial#adding-the-ball)
+  1. [Using bounce](Breakout-Tutorial#using-bounce)
+  1. [Using direction and speed](Breakout-Tutorial#using-direction-and-speed)
+3. [Make the ball bounce off the paddle](Breakout-Tutorial#make-the-ball-bounce-off-the-paddle)
+  1. [Collision detection](Breakout-Tutorial#collision-detection)
+4. [Adding the blocks](Breakout-Tutorial#adding-the-blocks)
+  1. [Using arrays](Breakout-Tutorial#using-arrays)
+5. [Adding points and lives](Breakout-Tutorial#adding-points-and-lives)
+  1. [Custom variables](Breakout-Tutorial#custom-variables)
+6. [Adding sounds](Breakout-Tutorial#adding-sounds)
+  1. [Sound blocks](Breakout-Tutorial#sound-blocks)
 
 ## Getting Started
 
