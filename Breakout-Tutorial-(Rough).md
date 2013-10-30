@@ -2,15 +2,16 @@ This is a rough work in progress at the moment that is neither complete nor fina
 (One key missing thing is that pictures will eventually be added of some steps to make them clearer and the block adding process easier to understand)
 
 Table of Contents
+
 1. Getting Started/Making the paddle
-   a) Explaining Sprites
-   b) The main loop and drawing objects
-   c) Getting user input and using messages
+   1. Explaining Sprites
+   1. The main loop and drawing objects
+   1. Getting user input and using messages
 2. Adding the ball
-   a) Using bounce
-   b) Using direction and speed
+   1. Using bounce
+   1. Using direction and speed
 3. Make the ball bounce off the paddle
-   a) Collision detection
+   1. Collision detection
 4. Adding the blocks
    a) Using arrays
 5. Adding points and lives
