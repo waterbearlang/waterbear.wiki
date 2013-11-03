@@ -10,7 +10,7 @@ This is a rough work in progress at the moment that is neither complete nor fina
 2. [Adding the ball](Breakout-Tutorial#adding-the-ball)
   1. [Using bounce](Breakout-Tutorial#using-bounce)
   1. [Using direction and speed](Breakout-Tutorial#using-direction-and-speed)
-3. [Make the ball bounce off the paddle](Breakout-Tutorial#make-the-ball-bounce-off-the-paddle)
+3. [Making the ball bounce off the paddle](Breakout-Tutorial#making-the-ball-bounce-off-the-paddle)
   1. [Collision detection](Breakout-Tutorial#collision-detection)
 4. [Adding the blocks](Breakout-Tutorial#adding-the-blocks)
   1. [Using arrays](Breakout-Tutorial#using-arrays)
@@ -65,7 +65,7 @@ The speed and direction dictate where the block will go, and the move block must
 
 But with that aside, we add the “turn sprite to ___ degrees” block underneath the speed block, and to get a random direction we’ll go into Math to find the “pick random __ to __” block and use 0 and 360 as our upper and lower bounds respectively. Now our ball has a direction and speed for movement and we just need to add the “move ___” block to our main loop. With that done we can run it and observe how bounce works, as well as play with the speed. 
 
-## Make the ball bounce off the paddle
+## Making the ball bounce off the paddle
 Now that our ball is bouncing around the screen, we need to add interaction with the paddle. This involves a few steps:
 Detecting when the ball is intersecting with the paddle (collision detection)
 Figuring out how the direction of the ball should be changed to bounce properly
