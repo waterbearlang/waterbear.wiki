@@ -8,7 +8,7 @@ This attribute is required; it specifies the type of block and must be one of th
 
 * "step" - the most basic type of block; something that performs a single action and moves on. It has sockets on the top and on the bottom.
 * "expression" - an expression block is one that returns a value and must be placed in the socket of another block.
-* "eventhandler" - this type of block lacks a socket at the top, though that doesn't prevent it from following a normal block; it has an internal context that can hold steps and contexts; however, event handler blocks cannot hold further event handler blocks.
+* "eventhandler" - this type of block lacks a socket at the top, though that doesn't prevent it from following a normal block; it has an internal context that can hold steps and contexts; however, event handler blocks cannot be nested in other blocks of any kind; they can only appear at the top level of the program.
 * "context" - similar to an event handler except that it does have a socket on the top and has no nesting restrictions.
 
 ###id
