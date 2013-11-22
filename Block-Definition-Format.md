@@ -59,4 +59,21 @@ This optional attribute specifies the UUID of an expression block which is taken
 
 ###options
 
-This optional attribute makes a dropdown menu control with the specified array of options. The special value "keys" indicates a dropdown that allows the user to pick from a list of common keyboard keys.
+This optional attribute makes a dropdown menu control with the specified array of options. However, currently there is no support for arbitrary lists; the value of the attribute should be a key used to look up the list. The following lists are available:
+
+* "keys" - A list of common keyboard keys
+* "boolean" - true or false
+* "blocktypes"
+* "types"
+* "rettypes"
+* "units" - CSS units such as px, em, pt
+* "align" - Possible alignments
+* "baseline" - Possible text baseline settings
+* "linecap"
+* "linejoin"
+* "easing"
+* "fontweight"
+* "globalCompositeOperators"
+* "repetition"
+
+This list may not be comprehensive.
