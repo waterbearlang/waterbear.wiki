@@ -51,7 +51,7 @@ Specifies the type of data the socket accepts. Certain types (such as "string", 
 
 ###value
 
-This optional attribtue specifies a default value for a socket that includes an editable control.
+This optional attribute specifies a default value for a socket that includes an editable control.
 
 ###block
 
