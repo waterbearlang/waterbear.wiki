@@ -11,7 +11,7 @@
 * Matti Nelimarkka
 * Nyyti Kinnunen
 
-## 2013 UCOSP Students
+## 2013 [UCOSP](http://ucosp.ca/) Students
 
 * Alexei Pepers @apeppers
 * Danny Wilson @dannywils
