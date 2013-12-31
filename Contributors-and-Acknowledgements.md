@@ -1,15 +1,5 @@
 # Contributors
 
-## Discussion and encouragement
-
-* Steve Dekorte
-* Alex Payne
-* Bob Nystrom
-* Wolf Rentzsch
-* Victoria Wang
-* Brian Leroux
-* Christopher Fry
-
 ## Brave early adopters
 
 * Martyn Eggleton @stretchyboy
@@ -41,10 +31,30 @@
 
 ## Mozilla Friends of Waterbear
 
-* Roland Tanglao
-* Mike Hoye
-* Greg Wilson
-* Mavis Ou
-* Sabrina Ng
-* Luke Pacholski
+* Roland Tanglao @rtanglao
+* Mike Hoye @mhoye
+* Greg Wilson @gvwilson
+* Mavis Ou @mmmavis
+* Sabrina Ng @sabrinang
+* Luke Pacholski @flukeout
 
+## Discussion and encouragement
+
+* Steve Dekorte @stevedekorte
+* Alex Payne @al3x
+* Bob Nystrom @munificent
+* Wolf Rentzsch @rentzsch
+* Victoria Wang @violasong
+* Brian Leroux @brianleroux
+* Christopher Fry
+
+## Library Acknowledgements
+
+Waterbear uses the following Javascript libraries and would not be here without them:
+
+* [YepNope](http://yepnopejs.com/)
+* [Beautify](http://jsbeautifier.org/)
+* [Highlight](http://softwaremaniacs.org/soft/highlight/)
+* [PrefixFree](http://leaverou.github.io/prefixfree/)
+* [Processing.js](http://processingjs.org/)
+* [SAT](http://jriecken.github.io/sat-js/docs/SAT.html)
