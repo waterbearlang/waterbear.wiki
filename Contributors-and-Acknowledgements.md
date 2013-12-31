@@ -5,6 +5,10 @@
 * Martyn Eggleton @stretchyboy
 * Blake Bourque @TechplexEngineer
 
+## Code Contributors
+
+* Christopher de Beer @christopherdebeer
+
 ## [Team Water](http://2012.euhackathon.eu/team-water-3-finland-coding-for-kids/), winners of the 2012 European Hack4Kids
 
 * Noora Vainio
@@ -32,6 +36,7 @@
 ## Mozilla Friends of Waterbear
 
 * Roland Tanglao @rtanglao
+* Atul Varma @toolness
 * Mike Hoye @mhoye
 * Greg Wilson @gvwilson
 * Mavis Ou @mmmavis
