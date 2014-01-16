@@ -10,3 +10,18 @@ Waterbear is pre-alpha software, very raw, and in constant flux right now.
 
 For more information of terminology used in the Waterbear project see the: [Glossary](http://github.com/waterbearlang/waterbear/wiki/Glossary)    
 Interested in the reasoning behind the block-nature of the interface, see [Why Blocks?](http://github.com/waterbearlang/waterbear/wiki/Why-Blocks%3F)
+
+###For users
+
+* [[Getting Started]]
+* [[Why blocks?]]
+* [[Objects Overview]]
+* [[Breakout tutorial]]
+
+###For developers
+
+* [[Contributors and Acknowledgements]]
+* [[How to Contribute]]
+* [[Block Definition Format]]
+* [[Debugging Waterbear|Debugging Waterbear with browser developer tools]]
+* [[Glossary]]
