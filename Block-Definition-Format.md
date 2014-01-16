@@ -60,7 +60,7 @@ This optional attribute specifies the UUID of an expression block which is taken
 
 ###options
 
-This optional attribute makes a dropdown menu control with the specified array of options. However, currently there is no support for arbitrary lists; the value of the attribute should be a key used to look up the list. Each language can define it's option lists. The following lists are examples available in the JavaScript language:
+This optional attribute makes a dropdown menu control with the specified array of options. However, currently there is no support for arbitrary lists; the value of the attribute should be a key used to look up the list. Each language can define its option lists. The following lists are examples available in the JavaScript language:
 
 * "keys" - A list of common keyboard keys
 * "boolean" - true or false
