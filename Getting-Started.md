@@ -7,6 +7,8 @@ The fastest way to get it running under a webserver, once you have the files on 
 ```
 In Python 2:
 python -m SimpleHTTPServer
+```
+```
 In Python 3:
 python -m http.server
 ```
