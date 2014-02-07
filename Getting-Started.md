@@ -5,7 +5,10 @@ Waterbear is pure Javascript. No server-side component is needed. It runs as a s
 The fastest way to get it running under a webserver, once you have the files on your local machine, is to switch into the waterbear directory and start up a python webserver like so:
 
 ```
+In Python 2:
 python -m SimpleHTTPServer
+In Python 3:
+python -m http.server
 ```
 
 That will give you a webserver for static files, running by default on port 8000, so in your browser go to http://localhost:8000/
