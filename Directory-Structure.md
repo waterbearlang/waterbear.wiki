@@ -22,6 +22,6 @@ waterbear
 - `examples/` - examples accessible by menu bar
 - `languages/` - contains necessary data for waterbear to implement a language
 - `lib/` - necessary libraries to build waterbear
-- `scripts` - the heart of waterbear code
-- `stylesheets` - stylesheets
-- `template` - misc. html used for various pieces of waterbear
+- `scripts/` - the heart of waterbear code
+- `stylesheets/` - stylesheets
+- `template/` - misc. html used for various pieces of waterbear
