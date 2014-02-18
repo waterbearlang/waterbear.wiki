@@ -1,5 +1,3 @@
-## Directory Structure
-
 ```
 waterbear
 ├── bin
