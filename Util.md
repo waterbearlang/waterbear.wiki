@@ -25,7 +25,7 @@ Distance between two points using Pythagorean theorem.
 The area of overlap between two rects.
 
 <a name="rect" href="Util#wiki-rect">#</a> wb.<b>rect</b>(<i>elem</i>)
-Utility for `calling elem.getBoundingClientRect()`.
+Utility for calling `elem.getBoundingClientRect()`.
 
 <a name="overlap" href="Util#wiki-overlap">#</a> wb.<b>overlap</b>(<i>elem1</i>, <i>elem2</i>)
 
