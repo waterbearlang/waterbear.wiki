@@ -8,9 +8,22 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 Initialize both menu (template) blocks and instance (script) blocks, maintain their state, serialize and deserialize them.
 
+* [wb.blockRegistery](Block#blockRegistery)
+* [wb.Block](Block#Block)
+* [wb.blockDesc](Block#blockDesc)
+* [wb.registerSeqNum](Block#registerSeqNum)
+* [wb.resetSeqNum](Block#resetSeqNum)
+* [wb.cloneBlock](Block#cloneBlock)
+* [wb.codeFromBlock](Block#codeFromBlock)
+* [wb.changeName](Block#changeName)
+* [wb.getSockets](Block#getSockets)
+* [wb.getSocketValue](Block#getSocketValue)
+
 ### [[Drag]]
 
 Waterbear has some fairly specific drag-and-drop requirements, and has to work across both desktop and mobile browsers, so it has its own custom dragging library for this. Since the time of writing this library, some libraries have added support across desktop and mobile browsers, so we should investigate using a more standard library at some point.
+
+* [wb.initializeDragHandlers](Drag#initializeDragHandlers)
 
 ### [[Event]]
 
@@ -31,6 +44,8 @@ Parse the URL queries and make them available to the rest of the code. Used to d
 ### [[UI]]
 
 Support for various generic UI features in the IDE: buttons, accordion view, tab switching. Also has nascent support for the coming context menus. The block menus are built here.
+
+* [wb.menu]
 
 ### [[Util]]
 
@@ -60,7 +75,15 @@ Simple utility methods and helpers. Some jQuery-ish replacements.
 ### [[UUID]]
 
 * [uuid](UUID#uuid) - returns a universally unique identifier as a string
+* [isUuid](UUID#isUuid)
 
 ### [[Workspace]]
 
 This is where the IDE is defined and implemented, built around the framework provided by HTML in the [language].html file. Event handlers, load and save, switching views, downloading code, etc. are handled here.
+
+* [wb.language](Workspace#language)
+* [wb.loaded](Workspace#loaded)
+* [wb.clearScripts](Workspace#clearScripts)
+* [wb.historySwitchState](Workspace#historySwitchState)
+* [wb.createWorkspace](Workspace#createWorkspace)
+* [wb.wireUpWorkspace](Workspace#wireUpWorkspace)
