@@ -45,6 +45,21 @@ Utilities for handling event delegation, normalization between touch and mouse/t
 * [Event.once](Event#once)
 * [Event.trigger](Event#trigger)
 
+### [[File]]
+
+* [wb.saveCurrentScripts](File#saveCurrentScripts)
+* [wb.saveCurrentScriptsToGist](File#saveCurrentScriptsToGist)
+* [wb.loadRecentGists](File#loadRecentGists)
+* [wb.createDownloadUrl](File#createDownloadUrl)
+* [wb.loadScriptsFromGistId](File#loadScriptsFromGistId)
+* [wb.loadScriptsFromFilesystem](File#loadScriptsFromFilesystem)
+* [wb.loadCurrentScripts](File#loadCurrentScripts)
+* [wb.getFiles](File#getFiles)
+
+### [[Menu]]
+
+* [wb.toggleState](Menu#toggleState)
+
 ### [[QueryParams]]
 
 Parse the URL queries and make them available to the rest of the code. Used to determine embed mode, to load from gists, etc.
@@ -57,6 +72,13 @@ Parse the URL queries and make them available to the rest of the code. Used to d
 Support for various generic UI features in the IDE: buttons, accordion view, tab switching. Also has nascent support for the coming context menus. The block menus are built here.
 
 * [wb.menu](UI#menu)
+
+### [[Undo]]
+
+* [wb.history.add](Undo#history_add)
+* [wb.history.undo](Undo#history_undo)
+* [wb.history.redo](Undo#history_redo)
+* [wb.history.clear](Undo#history_clear)
 
 ### [[Util]]
 
