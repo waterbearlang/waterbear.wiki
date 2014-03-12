@@ -56,7 +56,7 @@ Parse the URL queries and make them available to the rest of the code. Used to d
 
 Support for various generic UI features in the IDE: buttons, accordion view, tab switching. Also has nascent support for the coming context menus. The block menus are built here.
 
-* [wb.menu]
+* [wb.menu](UI#menu)
 
 ### [[Util]]
 
