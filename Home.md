@@ -23,6 +23,7 @@ Interested in the reasoning behind the block-nature of the interface, see [Why B
 * [[Contributors and Acknowledgements]]
 * [[How to Contribute]]
 * [[Directory Structure]]
+* [[API Reference]]
 * [[Block Definition Format]]
 * [[Debugging Waterbear|Debugging Waterbear with browser developer tools]]
 * [[Glossary]]
