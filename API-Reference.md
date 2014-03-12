@@ -92,16 +92,16 @@ Simple utility methods and helpers. Some jQuery-ish replacements.
 * [wb.findAll](Util#findAll) - returns a (true) array of all decendants that match selector
 * [wb.findChildren](Util#findChildren) - find direct children which match selector as an array
 * [wb.findChild](Util#findChild) - find the first child which matches selector
-* [wb.hide](Util#hide)
+* [wb.hide](Util#hide) - hides an element
 * [wb.indexOf](Util#indexOf) - what is the index of this element in a list of its parents children?
 * [wb.jsonp](Util#jsonp) - minimal support for jsonp, should probably be replaced by a better library
 ## Note: global variable wb is initialized in the HTML before any javascript files are loaded (in template/template.html)
 * [wb.makeArray](Util#makeArray) - turns an array-like into a true array
 * [wb.matches](Util#matches) - does elem match selector?
 * [wb.overlap](Util#overlap) returns the area of overlap between two elements
-* [wb.overlapRect](Util#overlapRect): the area of overlap between two rects
+* [wb.overlapRect](Util#overlapRect) - the area of overlap between two rects
 * [wb.reposition](Util#reposition) - moves an absolutely positioned element
-* [wb.show](Util#show)
+* [wb.show](Util#show) - shows a hidden element
 * [wb.rect](Util#rect) - utility for calling elem.getBoundingClientRect()
 * [wb.resize](Util#resize) - resizes a text input based on the length of its content
 
