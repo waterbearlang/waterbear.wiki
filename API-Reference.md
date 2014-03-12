@@ -12,7 +12,7 @@ Initialize both menu (template) blocks and instance (script) blocks, maintain th
 
 Waterbear has some fairly specific drag-and-drop requirements, and has to work across both desktop and mobile browsers, so it has its own custom dragging library for this. Since the time of writing this library, some libraries have added support across desktop and mobile browsers, so we should investigate using a more standard library at some point.
 
-### event.js
+[Event](Event)
 
 Utilities for handling event delegation, normalization between touch and mouse/trackpad events, custom events, and tying events to blocks.
 
