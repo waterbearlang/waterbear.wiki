@@ -4,6 +4,17 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ## Waterbear Scripts
 
+### [[Ajax]]
+
+* [ajax.x](Ajax#x)
+* [ajax.serialize](Ajax#serialize)
+* [ajax.send](Ajax#send)
+* [ajax.get](Ajax#get)
+* [ajax.gets](Ajax#gets)
+* [ajax.post](Ajax#post)
+* [ajax.update](Ajax#update)
+* [ajax.submit](Ajax#submit)
+
 ### [[Block]]
 
 Initialize both menu (template) blocks and instance (script) blocks, maintain their state, serialize and deserialize them.
