@@ -40,9 +40,9 @@ Waterbear has some fairly specific drag-and-drop requirements, and has to work a
 
 Utilities for handling event delegation, normalization between touch and mouse/trackpad events, custom events, and tying events to blocks.
 
-* [Event.on](Event#on)
-* [Event.once](Event#once)
-* [Event.off](Event#off)
+* [Event.on](Event#on) - registers an event handler on the event target
+* [Event.once](Event#once) - removes an event handler from the event target
+* [Event.off](Event#off) - registers an event handler on the event target and removes it immediately after the event is fired
 * [Event.trigger](Event#trigger)
 
 ### [[File]]
