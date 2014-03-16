@@ -1,4 +1,4 @@
-To add a new language wrapper to waterbear, the following files and methods must be added:
+<p>To add a new language wrapper to waterbear, the following files and methods must be added:</p>
 1. In the template directory, template/:
 
 <language>.examples
