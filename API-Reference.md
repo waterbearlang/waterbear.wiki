@@ -107,7 +107,7 @@ Simple utility methods and helpers. Some jQuery-ish replacements.
 
 ### [[UUID]]
 
-* [isUuid](UUID#isUuid)
+* [isUuid](UUID#isUuid) - tests if the given value has a UUID format
 * [uuid](UUID#uuid) - returns a universally unique identifier as a string
 
 ### [[Workspace]]
