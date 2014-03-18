@@ -1,15 +1,19 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Event**
 
-<a name="on" href="Event#wiki-on">#</a> Event.__on__(_elem_, _eventname_, _selector_, _handler_, _onceOnly_)
+<a name="on" href="Event#wiki-on">#</a>
+Event.__on__(*elem*, *eventname*, *selector*, *handler*, *onceOnly*)
 
 Registers an event handler on the event target.
 
-<a name="off" href="Event#wiki-off">#</a> Event.__off__(_elem_, _eventname_, _handler_)
+<a name="off" href="Event#wiki-off">#</a>
+Event.__off__(*elem*, *eventname*, *handler*)
 
 Removes an event handler from the event target.
 
-<a name="once" href="Event#wiki-once">#</a> Event.__once__(_elem_, _eventname_, _selector_, _handler_)
+<a name="once" href="Event#wiki-once">#</a>
+Event.__once__(*elem*, *eventname*, *selector*, *handler*)
 
 Registers an event handler on the event target and removes it immediately after the event is fired.
 
-<a name="trigger" href="Event#wiki-trigger">#</a> Event.__trigger__(_elemOrSelector_, _eventname_, _data_)
+<a name="trigger" href="Event#wiki-trigger">#</a>
+Event.__trigger__(*elemOrSelector*, *eventname*, _data_)
