@@ -5,7 +5,7 @@ wb.__isUuid__(*value*)
 
 Tests if the given value has a UUID format.
 
-*value*: 
+* *value*: 
 
 <a name="uuid" href="Util#wiki-uuid">#</a>
 wb.__uuid__()
