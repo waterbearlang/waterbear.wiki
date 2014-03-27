@@ -3,26 +3,32 @@
 <a name="get" href="Ajax#wiki-get">#</a>
 wb.__get__(*url*, *func*, *err*)
 
-* *url*: 
-* *func*: 
-* *err*: 
+Loads data from the server using a HTTP GET request.
+
+* *url*: A string containing the URL to which the request is sent.
+* *func*: A callback function that is executed if the request succeeds.
+* *err*: A callback function that is executed if the request fails.
 
 ===
 
 <a name="gets" href="Ajax#wiki-gets">#</a>
 wb.__gets__(*url*)
 
-* *url*: 
+Loads data from the server using a HTTP GET request and returns the response text.
+
+* *url*: A string containing the URL to which the request is sent.
 
 ===
 
 <a name="post" href="Ajax#wiki-post">#</a>
 wb.__post__(*url*, *func*, *args*, *err*)
 
-* *url*: 
-* *func*: 
+Loads data from the server using a HTTP POST request.
+
+* *url*: A string containing the URL to which the request is sent.
+* *func*: A callback function that is executed if the request succeeds.
 * *args*: 
-* *err*: 
+* *err*: A callback function that is executed if the request fails.
 
 ===
 
@@ -40,9 +46,9 @@ wb.__send__(*url*, *func*, *method*, *args*, *err*)
 <a name="serialize" href="Ajax#wiki-serialize">#</a>
 wb.__serialize__(*f*)
 
-Encodes a set of form elements as a string for submission
+Encodes a set of form elements as a string for submission.
 
-* *f*: the form element
+* *f*: The form element.
 
 ===
 
