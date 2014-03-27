@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Ajax**
 
 <a name="get" href="Ajax#wiki-get">#</a>
-wb.__get__(*url*, *func*, *err*)
+ajax.__get__(*url*, *func*, *err*)
 
 Loads data from the server using a HTTP GET request.
 
@@ -12,7 +12,7 @@ Loads data from the server using a HTTP GET request.
 ===
 
 <a name="gets" href="Ajax#wiki-gets">#</a>
-wb.__gets__(*url*)
+ajax.__gets__(*url*)
 
 Loads data from the server using a HTTP GET request and returns the response text.
 
@@ -21,7 +21,7 @@ Loads data from the server using a HTTP GET request and returns the response tex
 ===
 
 <a name="post" href="Ajax#wiki-post">#</a>
-wb.__post__(*url*, *func*, *args*, *err*)
+ajax.__post__(*url*, *func*, *args*, *err*)
 
 Loads data from the server using a HTTP POST request.
 
@@ -33,7 +33,7 @@ Loads data from the server using a HTTP POST request.
 ===
 
 <a name="send" href="Ajax#wiki-send">#</a>
-wb.__send__(*url*, *func*, *method*, *args*, *err*)
+ajax.__send__(*url*, *func*, *method*, *args*, *err*)
 
 * *url*: 
 * *func*: 
@@ -44,7 +44,7 @@ wb.__send__(*url*, *func*, *method*, *args*, *err*)
 ===
 
 <a name="serialize" href="Ajax#wiki-serialize">#</a>
-wb.__serialize__(*f*)
+ajax.__serialize__(*f*)
 
 Encodes a set of form elements as a string for submission.
 
@@ -53,7 +53,7 @@ Encodes a set of form elements as a string for submission.
 ===
 
 <a name="submit" href="Ajax#wiki-submit">#</a>
-wb.__submit__(*url*, *elm*, *frm*)
+ajax.__submit__(*url*, *elm*, *frm*)
 
 * *url*: 
 * *elm*: 
@@ -62,7 +62,7 @@ wb.__submit__(*url*, *elm*, *frm*)
 ===
 
 <a name="update" href="Ajax#wiki-update">#</a>
-wb.__update__(*url*, *elm*)
+ajax.__update__(*url*, *elm*)
 
 * *url*: 
 * *elm*: 
@@ -70,6 +70,6 @@ wb.__update__(*url*, *elm*)
 ===
 
 <a name="x" href="Ajax#wiki-x">#</a>
-wb.__x__()
+ajax.__x__()
 
 Returns a browser-dependent Ajax object.
