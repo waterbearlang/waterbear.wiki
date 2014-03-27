@@ -40,7 +40,9 @@ wb.__send__(*url*, *func*, *method*, *args*, *err*)
 <a name="serialize" href="Ajax#wiki-serialize">#</a>
 wb.__serialize__(*f*)
 
-* *f*: 
+Encodes a set of form elements as a string for submission
+
+* *f*: the form element
 
 ===
 
@@ -63,3 +65,5 @@ wb.__update__(*url*, *elm*)
 
 <a name="x" href="Ajax#wiki-x">#</a>
 wb.__x__()
+
+Returns a browser-dependent Ajax object.
