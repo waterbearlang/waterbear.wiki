@@ -27,7 +27,7 @@ Loads data from the server using a HTTP POST request.
 
 * *url*: A string containing the URL to which the request is sent.
 * *func*: A callback function that is executed if the request succeeds.
-* *args*: 
+* *args*: Data to be sent to the server.
 * *err*: A callback function that is executed if the request fails.
 
 ===
@@ -35,11 +35,13 @@ Loads data from the server using a HTTP POST request.
 <a name="send" href="Ajax#wiki-send">#</a>
 ajax.__send__(*url*, *func*, *method*, *args*, *err*)
 
-* *url*: 
-* *func*: 
-* *method*: 
-* *args*: 
-* *err*: 
+Perform an asynchronous HTTP (Ajax) request.
+
+* *url*: A string containing the URL to which the request is sent.
+* *func*: A callback function that is executed if the request succeeds.
+* *method*: The type of request to make ("POST" or "GET").
+* *args*: Data to be sent to the server.
+* *err*: A callback function that is executed if the request fails.
 
 ===
 
@@ -55,7 +57,7 @@ Encodes a set of form elements as a string for submission.
 <a name="submit" href="Ajax#wiki-submit">#</a>
 ajax.__submit__(*url*, *elm*, *frm*)
 
-* *url*: 
+* *url*: A string containing the URL to which the request is sent.
 * *elm*: 
 * *frm*: 
 
