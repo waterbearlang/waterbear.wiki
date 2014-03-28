@@ -9,7 +9,7 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 * [ajax.get](Ajax#get) - Loads data from the server using a HTTP GET request.
 * [ajax.gets](Ajax#gets) - Loads data from the server using a HTTP GET request and returns the response text.
 * [ajax.post](Ajax#post) - Loads data from the server using a HTTP POST request.
-* [ajax.send](Ajax#send)
+* [ajax.send](Ajax#send) - Perform an asynchronous HTTP (Ajax) request.
 * [ajax.serialize](Ajax#serialize)
 * [ajax.submit](Ajax#submit)
 * [ajax.update](Ajax#update)
