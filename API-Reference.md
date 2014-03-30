@@ -17,8 +17,6 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Block]]
 
-Initialize both menu (template) blocks and instance (script) blocks, maintain their state, serialize and deserialize them.
-
 * [wb.Block](Block#Block)
 * [wb.blockDesc](Block#blockDesc)
 * [wb.blockRegistery](Block#blockRegistery)
