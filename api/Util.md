@@ -1,5 +1,9 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Util**
 
+Simple utility methods and helpers. Some jQuery-ish replacements.
+
+***
+
 <a name="area" href="Util#wiki-area">#</a>
 wb.__area__(*elem*)
 
