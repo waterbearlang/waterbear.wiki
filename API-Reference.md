@@ -34,11 +34,9 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Event]]
 
-Utilities for handling event delegation, normalization between touch and mouse/trackpad events, custom events, and tying events to blocks.
-
-* [Event.on](Event#on) - registers an event handler on the event target
-* [Event.once](Event#once) - removes an event handler from the event target
-* [Event.off](Event#off) - registers an event handler on the event target and removes it immediately after the event is fired
+* [Event.on](Event#on) - Registers an event handler on the event target
+* [Event.once](Event#once) - Removes an event handler from the event target
+* [Event.off](Event#off) - Registers an event handler on the event target and removes it immediately after the event is fired
 * [Event.trigger](Event#trigger)
 
 ### [[File]]
@@ -57,8 +55,6 @@ Utilities for handling event delegation, normalization between touch and mouse/t
 * [wb.toggleState](Menu#toggleState)
 
 ### [[QueryParams]]
-
-Parse the URL queries and make them available to the rest of the code. Used to determine embed mode, to load from gists, etc.
 
 * [wb.queryParamsToUrl](QueryParams#queryParamsToUrl)
 * [wb.urlToQueryParams](QueryParams#urlToQueryParams)
