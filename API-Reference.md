@@ -61,8 +61,6 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[UI]]
 
-Support for various generic UI features in the IDE: buttons, accordion view, tab switching. Also has nascent support for the coming context menus. The block menus are built here.
-
 * [wb.menu](UI#menu)
 
 ### [[Undo]]
@@ -74,7 +72,6 @@ Support for various generic UI features in the IDE: buttons, accordion view, tab
 
 ### [[Util]]
 
-Simple utility methods and helpers. Some jQuery-ish replacements.
 * [wb.area](Util#area) - returns the area of an element
 * [wb.closest](Util#closest) - find nearest parent, or self, which matches selector, because this is one thing I really missed from jQuery
 * [wb.containedBy](Util#containedBy) - returns whether the rect of target is at least 90% contained by the rect of container
@@ -103,8 +100,6 @@ Simple utility methods and helpers. Some jQuery-ish replacements.
 * [uuid](UUID#uuid) - returns a universally unique identifier as a string
 
 ### [[Workspace]]
-
-This is where the IDE is defined and implemented, built around the framework provided by HTML in the [language].html file. Event handlers, load and save, switching views, downloading code, etc. are handled here.
 
 * [wb.clearScripts](Workspace#clearScripts)
 * [wb.createWorkspace](Workspace#createWorkspace)
