@@ -16,7 +16,7 @@ Returns the area of an element.
 <a name="closest" href="Util#wiki-closest">#</a>
 wb.__closest__(*elem*, *selector*)
 
-Find nearest parent, or self, which matches selector, because this is one thing I really missed from jQuery.
+Finds the nearest parent, or self, which matches selector.
 
 * *elem*: 
 * *selector*: 
@@ -26,7 +26,7 @@ Find nearest parent, or self, which matches selector, because this is one thing 
 <a name="containedBy" href="Util#wiki-containedBy">#</a>
 wb.__containedBy__(*target*, *container*)
 
-Returns whether the rect of target is at least 90% contained by the rect of container.
+Returns true if the rect of target is at least 90% contained by the rect of container.
 
 * *target*: 
 * *container*: 
@@ -36,7 +36,7 @@ Returns whether the rect of target is at least 90% contained by the rect of cont
 <a name="dist" href="Util#wiki-dist">#</a>
 wb.__dist__(*x1*, *y1*, *x2*, *y2*)
 
-Distance between two points using Pythagorean theorem.
+Returns the distance between two points using Pythagorean theorem.
 
 * *x1*: 
 * *y1*: 
@@ -59,7 +59,7 @@ Utility for dynamically creating DOM elements and structures.
 <a name="find" href="Util#wiki-find">#</a>
 wb.__find__(*elem*, *selector*)
 
-Return the first decendant that matches selector.
+Returns the first descendant that matches selector.
 
 * *elem*: 
 * *selector*: 
@@ -69,7 +69,7 @@ Return the first decendant that matches selector.
 <a name="findAll" href="Util#wiki-findAll">#</a>
 wb.__findAll__(*elem*, *selector*)
 
-Returns a (true) array of all decendants that match selector.
+Returns a (true) array of all descendants that match selector.
 
 * *elem*: 
 * *selector*: 
@@ -79,7 +79,7 @@ Returns a (true) array of all decendants that match selector.
 <a name="findChild" href="Util#wiki-findChild">#</a>
 wb.__findChild__(*elem*, *selector*)
 
-Find the first child which matches selector.
+Finds the first child which matches selector.
 
 * *elem*: 
 * *selector*: 
@@ -89,7 +89,7 @@ Find the first child which matches selector.
 <a name="findChildren" href="Util#wiki-findChildren">#</a>
 wb.__findChildren__(*elem*, *selector*)
 
-Find direct children which match selector as an array.
+Finds all direct children which match selector as an array.
 
 * *elem*: 
 * *selector*: 
@@ -106,7 +106,7 @@ Hides an element.
 <a name="indexOf" href="Util#wiki-indexOf">#</a>
 wb.__indexOf__(*elem*)
 
-What is the index of this element in a list of its parents children?
+Returns the index of this element in a list of its parents children.
 
 * *elem*: 
 
@@ -134,7 +134,7 @@ Turns an array-like into a true array.
 <a name="matches" href="Util#wiki-matches">#</a>
 wb.__matches__(*elem*, *selector*)
 
-Does elem match selector?
+Returns true if the element matches selector.
 
 * *elem*: 
 * *selector*: 
@@ -154,7 +154,7 @@ Returns the area of overlap between two elements.
 <a name="overlapRect" href="Util#wiki-overlapRect">#</a>
 wb.__overlapRect__(*r1*, *r2*)
 
-The area of overlap between two rects.
+Returns the area of overlap between two rects.
 
 * *r1*: 
 * *r2*: 
