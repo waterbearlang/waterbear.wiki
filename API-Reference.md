@@ -65,39 +65,39 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Undo]]
 
-* [wb.history.add](Undo#history_add)
-* [wb.history.clear](Undo#history_clear)
-* [wb.history.redo](Undo#history_redo)
-* [wb.history.undo](Undo#history_undo)
+* [wb.history.add](Undo#history_add) - Adds an action to the undo stack.
+* [wb.history.clear](Undo#history_clear) - Clears the undo stack.
+* [wb.history.redo](Undo#history_redo) - Redoes an action.
+* [wb.history.undo](Undo#history_undo) - Undoes an action.
 
 ### [[Util]]
 
-* [wb.area](Util#area) - returns the area of an element
-* [wb.closest](Util#closest) - find nearest parent, or self, which matches selector, because this is one thing I really missed from jQuery
-* [wb.containedBy](Util#containedBy) - returns whether the rect of target is at least 90% contained by the rect of container
-* [wb.dist](Util#dist) - distance between two points using Pythagorean theorem
-* [wb.elem](Util#elem) - utility for dynamically creating DOM elements and structures
-* [wb.find](Util#wb.find) - return the first decendant that matches selector
-* [wb.findAll](Util#findAll) - returns a (true) array of all decendants that match selector
-* [wb.findChildren](Util#findChildren) - find direct children which match selector as an array
-* [wb.findChild](Util#findChild) - find the first child which matches selector
-* [wb.hide](Util#hide) - hides an element
-* [wb.indexOf](Util#indexOf) - what is the index of this element in a list of its parents children?
+* [wb.area](Util#area) - Returns the area of an element.
+* [wb.closest](Util#closest) - Finds the nearest parent, or self, which matches selector.
+* [wb.containedBy](Util#containedBy) - Returns true if the rect of target is at least 90% contained by the rect of container
+* [wb.dist](Util#dist) - Returns the distance between two points using Pythagorean theorem.
+* [wb.elem](Util#elem) - Utility for dynamically creating DOM elements and structures.
+* [wb.find](Util#wb.find) - Returns the first descendant that matches selector.
+* [wb.findAll](Util#findAll) - Returns a (true) array of all descendants that match selector.
+* [wb.findChildren](Util#findChildren) - Finds all direct children which match selector as an array.
+* [wb.findChild](Util#findChild) - Finds the first child which matches selector.
+* [wb.hide](Util#hide) - Hides an element.
+* [wb.indexOf](Util#indexOf) - Returns the index of this element in a list of its parent's children.
 * [wb.jsonp](Util#jsonp) - minimal support for jsonp, should probably be replaced by a better library
 ## Note: global variable wb is initialized in the HTML before any javascript files are loaded (in template/template.html)
-* [wb.makeArray](Util#makeArray) - turns an array-like into a true array
-* [wb.matches](Util#matches) - does elem match selector?
-* [wb.overlap](Util#overlap) returns the area of overlap between two elements
-* [wb.overlapRect](Util#overlapRect) - the area of overlap between two rects
-* [wb.reposition](Util#reposition) - moves an absolutely positioned element
-* [wb.show](Util#show) - shows a hidden element
-* [wb.rect](Util#rect) - utility for calling elem.getBoundingClientRect()
-* [wb.resize](Util#resize) - resizes a text input based on the length of its content
+* [wb.makeArray](Util#makeArray) - Turns an array-like into a true array.
+* [wb.matches](Util#matches) - Returns true if the element matches selector.
+* [wb.overlap](Util#overlap) - Returns the area of overlap between two elements.
+* [wb.overlapRect](Util#overlapRect) - Returns the area of overlap between two rects.
+* [wb.reposition](Util#reposition) - Moves an absolutely positioned element.
+* [wb.show](Util#show) - Shows a hidden element.
+* [wb.rect](Util#rect) - Utility for calling `elem.getBoundingClientRect()`.
+* [wb.resize](Util#resize) - Resizes a text input based on the length of its content.
 
 ### [[UUID]]
 
-* [isUuid](UUID#isUuid) - tests if the given value has a UUID format
-* [uuid](UUID#uuid) - returns a universally unique identifier as a string
+* [isUuid](UUID#isUuid) - Tests if the given value has a UUID format.
+* [uuid](UUID#uuid) - Returns a universally unique identifier as a string.
 
 ### [[Workspace]]
 
