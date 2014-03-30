@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Event**
 
-Utilities for handling event delegation, normalization between touch and mouse/trackpad events, custom events, and tying events to bloc
+Utilities for handling event delegation, normalization between touch and mouse/trackpad events, custom events, and tying events to blocks.
+
+***
 
 <a name="on" href="Event#wiki-on">#</a>
 Event.__on__(*elem*, *eventname*, *selector*, *handler*, *onceOnly*)
