@@ -13,10 +13,11 @@ Interested in the reasoning behind the block-nature of the interface, see [Why B
 
 ###For users
 
-* [[Getting Started]]
+* [[Hello Waterbear!]]
 * [[Why blocks?]]
 * [[Objects Overview]]
 * [[Breakout tutorial]]
+* [Running Locally](https://github.com/waterbearlang/waterbear/wiki/Getting-Started)
 
 ###For developers
 
