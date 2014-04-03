@@ -1,6 +1,3 @@
-# Hello Waterbear
-----
-
 ## Overview 
 
 This is an overview of the interface of Waterbear. Below the image is a list of what feature each number refers to. Each feature will be detailed in the next section.
