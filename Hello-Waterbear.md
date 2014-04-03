@@ -19,15 +19,12 @@ This is an overview of the interface of Waterbear. Below the image is a list of 
 ### 1. Blocks Menu
 The Block Menu is where all of the blocks are stored. A user can expand any section and drag the blocks out from the menu onto the workspace or into the Scratchpad. There is also a search bar that can be used to search for blocks by keyword.
 
-The Block Menu with the "Arrays" section expanded to show all of the blocks related to arrays. 
-
+The Block Menu with the "Arrays" section expanded to show all of the blocks related to arrays.
+ 
 ![](http://i.imgur.com/lBXxgwk.png)
-<br><br>
 
 The user has search for "array" and the only blocks showing in the Block Menu are related to arrays. 
-
 ![](http://i.imgur.com/BAWz1ID.png)
-<br><br>
 
 ### 2. Toolbar
 ![](http://i.imgur.com/mSzex1a.png)
@@ -110,7 +107,8 @@ If you run the script, you will see "Hello World" in your preview window and the
 ### Hello World - Javascript Console
 
 #### Step 1 - Find blocks
-We search for "console" in the search box. We are going to want the "console log" block. This will allow us to print a string to the Javascript console. Drag the block to the Workspace.
+We search for "console" in the search box. We are going to want the "console log" block. This will allow us to print a string to the Javascript console. Drag the block to the Workspace. 
+
 ![](http://i.imgur.com/F20HlAk.png)
 
 #### Step 2 - Fill in sockets
