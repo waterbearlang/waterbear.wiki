@@ -4,7 +4,7 @@ This is an overview of the interface of Waterbear. Below the image is a list of 
 
 ### Waterbear Interface
 
-![](http://i.imgur.com/cl1yn0N.png)
+![](http://i.imgur.com/aLp2YJQ.png)
 
 
 1. **Blocks Menu** - Categories of all blocks available in waterbear
