@@ -145,7 +145,7 @@ ide.js is the main file you will be working with and will look as follows:
     
         // End UI section
     
-        //This is a list of some of the types of choiceLists you can create for
+        //This is a list of some of the choices you can have for choiceLists you can create for
         //your blocks. This example is taken from the JS ide file
         wb.choiceLists = {
             boolean: ['true', 'false'],
