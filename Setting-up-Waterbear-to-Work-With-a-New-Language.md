@@ -170,7 +170,7 @@ All of the functions in this skeleton should be included to make sure a language
 ### Testing
 Now that you have a (hopefully) working setup of files you should be able to start up your language. First start by building your language with (???). After you have built your language you can run it by going to `routetohost/myNewLanguage.html`. If using a local python server you should be able to connect using `localhost:8000/myNewLanguage.html`.  
 
-If you haven't made any changes to the skeleton files this will not look very exciting you should have no blocks and no running environment even if you had block definitions. However you have taken the first steps to creating a new language! From here if you plan to have the language run in browser you should work on getting runScript() working. After your code can run in browser (or if it isn't going to) block definitions should be created to test your implementation of runScript(). a good test block file is:  
+If you haven't made any changes to the skeleton files this will not look very exciting you should have no blocks and no running environment for your code even if you had block definitions. However you have taken the first steps to creating a new language! From here if you plan to have the language run in browser you should work on getting runScript() working. After your code can run in browser (or if it isn't going to) block definitions should be created to test your implementation of runScript(). a good test block file is:  
 
     (function(wb){
         'use strict';
