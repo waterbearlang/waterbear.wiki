@@ -20,7 +20,7 @@ To begin you should start by creating a new directory which will house all of yo
 Items marked with "+" are folders while "-" marks files that are automatically generated.
 
 ##Getting Started
-To get started you need at minimum  
+To get started you need at minimum to create
 * blocks  
 * templates
 * examples.html
