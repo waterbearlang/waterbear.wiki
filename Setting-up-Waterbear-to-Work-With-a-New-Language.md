@@ -14,6 +14,7 @@ To begin you should start by creating a new directory which will house all of yo
             stage.html
           config.json  
           ide.js  
+          myNewLang.css
           -index.html  
           -runtime.html  
           runtime.js  
@@ -26,7 +27,9 @@ To get started you need at minimum to create
 * examples.html
 * stage.html  
 * config.json  
+* myNewLang.css
 * ide.js  
+
 
 ### blocks
 The folder blocks holds your block definitions.
@@ -57,6 +60,25 @@ config.json holds information for the build script about your language. The file
 	    "ideLibs": ["ajax", "beautify", "highlight", "events.min"] ;;libraries used by the IDE
                                                                    ;;include at least ajax and events.min
     }  
+
+### myNewLang.css
+This file should have an entry for how to color each block group in the language and value group. The file should look like this:  
+
+    /* block and border colours for different groups of blocks */
+    
+    //generic block group called "blockname"
+    .blockname, .blockname .holder{
+        border-color: hsl(296, 65%, 57%);
+        background-color: hsl(296, 65%, 77%);
+    }
+   
+    /* Border colours for type values and sockets */
+    
+    //set what the "any" type looks like
+    .any, .any .holder{
+        border-color: gray;
+    }
+
 ### ide.js
 ide.js is the main file you will be working with and will look as follows:  
 
