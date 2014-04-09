@@ -66,8 +66,8 @@ This file should have an entry for how to color each block group in the language
 
     /* block and border colours for different groups of blocks */
     
-    //generic block group called "blockname"
-    .blockname, .blockname .holder{
+    //generic block group called "control"
+    .control, .control.holder{
         border-color: hsl(296, 65%, 57%);
         background-color: hsl(296, 65%, 77%);
     }
@@ -171,6 +171,7 @@ All of the functions in this skeleton should be included to make sure a language
 Now that you have a (hopefully) working setup of files you should be able to start up your language. First start by building your language with (???). After you have built your language you can run it by going to `routetohost/myNewLanguage.html`. If using a local python server you should be able to connect using `localhost:8000/myNewLanguage.html`.  
 
 If you haven't made any changes to the skeleton files this will not look very exciting you should have no blocks and no running environment even if you had block definitions. However you have taken the first steps to creating a new language! From here if you plan to have the language run in browser you should work on getting runScript() working. After your code can run in browser (or if it isn't going to) block definitions should be created to test your implementation of runScript(). a good test block file is:  
+
     (function(wb){
         'use strict';
         wb.menu(
@@ -194,9 +195,7 @@ If you haven't made any changes to the skeleton files this will not look very ex
             ]
         });
     })(wb);
-    
-
-This should be saved as "controls_blockmenu.js".this block will take any input so if you want to test your implementation before doing any more work you can just type language code into this block.
+This should be saved as "controls_blockmenu.js". You should also make sure you have a copy of the example css file for this to work. The block defined in this file will take any input so if you want to test your implementation before doing any more work you can just type language code into this block to make sure your runScript() is working properly.
 
 ## More Advanced
 Now that you have a basic implementation some more files can be covered.
