@@ -32,7 +32,7 @@ To get started you need at minimum to create
 
 
 ### blocks
-The folder blocks holds your block definitions.
+The folder blocks holds your block definitions. Information on how to create block definitions can be found [here](http://github.com/waterbearlang/waterbear/wiki/Block-Definition-Format).
 
 ### examples.html
 The examples file holds menu definitions for the examples that you include in the examples folder. They are of the form:  
