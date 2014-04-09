@@ -55,4 +55,95 @@ config.json holds information for the build script about your language. The file
 	    "styles": ["highlight-github"], ;;styles for the code can use highlight-github or nothing
 	    "ideLibs": ["ajax", "beautify", "highlight", "events.min"] ;;libraries used by the IDE
                                                                    ;;include at least ajax and events.min
-    }
+    }  
+### ide.js
+ide.js is the main file you will be working with and will look as follows:  
+
+    (function(wb,Event){
+        // Add some utilities
+        'use strict';
+        wb.wrap = function(script){}; //This function is used to wrap necessary additions around the script
+                                    
+                                      
+        //This function is used to setup running the script
+        //it is called automatically on change of script
+        //should always end with calling runScript
+        function runCurrentScripts(force){ 
+            if (!(wb.autorun || force)){
+                // false alarm, we were notified of a script change, but user hasn't asked us to restart script
+                return;
+            }
+            document.body.classList.add('running');
+            if (!wb.scriptLoaded){
+                console.log('not ready to run script yet, waiting');
+                return;
+            }else{
+                console.log('ready to run script, let us proceed to the running of said script');
+            }
+            var blocks = wb.findAll(document.body, '.scripts_workspace'); //gets all the blocks
+            //UPDATE THINGS NECESSARY FOR RUNNING 
+            wb.runScript( wb.prettyScript(blocks) ); //actually run the script
+    
+        } 
+        wb.runCurrentScripts = runCurrentScripts;
+    
+    
+        if (!wb.iframeReady){
+            document.querySelector('.stageframe').addEventListener('load', function(event){
+                console.log('iframe ready, waiting: %s', !!wb.iframewaiting);
+                if (wb.iframewaiting){
+                    wb.iframewaiting();
+                }
+                wb.iframewaiting = null;
+            }, false);
+        }
+    
+        //this function takes in the script and should actually run it and produce
+        //output to the iframe Stage
+        wb.runScript = function(script){}; 
+    
+        function clearStage(event){} //this function should include all functionality required to clear the Stage
+        wb.clearStage = clearStage;
+        Event.on('.clear-stage', 'click', null, clearStage);
+        Event.on('.edit-script', 'click', null, clearStage);
+    
+    
+        //this function produces the script from the blocks
+        wb.prettyScript = function(elements){
+            return elements.map(function(elem){
+                return wb.codeFromBlock(elem);
+            }).join('');
+        }; 
+    
+        //this function writes the script to view so that the code can be seen
+        wb.writeScript = function(elements, view){
+            view.innerHTML = '<pre class="language-javascript">' + wb.prettyScript(elements) + '</pre>';
+        };
+    
+        // End UI section
+    
+        //This is a list of some of the types of choiceLists you can create for
+        //your blocks. This example is taken from the JS ide file
+        wb.choiceLists = {
+            boolean: ['true', 'false'],
+            keys: 'abcdefghijklmnopqrstuvwxyz0123456789*+-./'
+                .split('').concat(['up', 'down', 'left', 'right',
+                'backspace', 'tab', 'return', 'shift', 'ctrl', 'alt',
+                'pause', 'capslock', 'esc', 'space', 'pageup', 'pagedown',
+                'end', 'home', 'insert', 'del', 'numlock', 'scroll', 'meta']),
+            blocktypes: ['step', 'expression', 'context', 'eventhandler', 'asset'],
+            types: ['string', 'number', 'boolean', 'array', 'object', 'function', 'any'],
+            rettypes: ['none', 'string', 'number', 'boolean', 'array', 'object', 'function', 'any']
+        };
+    
+        Event.on('.socket input', 'click', null, function(event){
+            event.wbTarget.focus();
+            event.wbTarget.select();
+        });
+    
+    })(wb, Event);  
+It should contain all of the noted information to run properly.
+    
+
+ 
+
