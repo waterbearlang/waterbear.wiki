@@ -38,7 +38,7 @@ The examples file holds menu definitions for the examples that you include in th
 This file can be left empty.
 
 ### stage.html
-Stage.html allows you to define the Stage which is where your languages code will be ran if it runs in the browser. A skeleton file for this looks like:  
+Stage.html allows you to define the Stage which is where your languages code will be output if it runs in the browser. A skeleton file for this looks like:  
 
     <div class="results">
         <div class="scripts_text_view"></div>
