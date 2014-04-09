@@ -4,21 +4,21 @@ This page is intended to help you to understand everything required for getting 
 ## File Hierarchy 
 To begin you should start by creating a new directory which will house all of your language specific config files. This file structure should look like this:  
 
-    +waterbear  
-      +languages  
-        +myNewLanguage  
-          +blocks  
-          +examples  
-          +templates  
-            examples.html
-            stage.html
-          config.json  
-          ide.js  
-          myNewLang.css
-          -index.html  
-          -runtime.html  
-          runtime.js  
-Items marked with "+" are folders while "-" marks files that are automatically generated.
+    waterbear  
+    ├── languages  
+        ├── myNewLanguage  
+            ├──blocks  
+            ├──examples  
+            ├──templates  
+            |  ├──examples.html
+            |  └──stage.html
+            ├──config.json  
+            ├──ide.js  
+            ├──myNewLang.css
+            ├──~index.html  
+            ├──~runtime.html  
+            ├──runtime.js  
+"~" marks files that are automatically generated.
 
 ##Getting Started
 To get started you need at minimum to create
