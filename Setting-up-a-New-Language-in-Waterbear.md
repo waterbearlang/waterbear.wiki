@@ -5,8 +5,8 @@ This page is intended to help you to understand everything required for getting 
 To begin you should start by creating a new directory which will house all of your language specific config files. This file structure should look like this:  
 
     waterbear  
-    ├── languages  
-        ├── myNewLanguage  
+    └── languages  
+        └── myNewLanguage  
             ├──blocks  
             ├──examples  
             ├──templates  
