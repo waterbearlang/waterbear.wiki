@@ -195,7 +195,7 @@ If you haven't made any changes to the skeleton files this will not look very ex
             ]
         });
     })(wb);
-This should be saved as "controls_blockmenu.js". You should also make sure you have a copy of the example css file for this to work. The block defined in this file will take any input so if you want to test your implementation before doing any more work you can just type language code into this block to make sure your runScript() is working properly.
+This should be saved as "controls_blockmenu.js". You should also make sure you have a copy of the example myNewLang.css file shown on this page for this to work. The block defined in this file will take any input so if you want to test your implementation before doing any more work you can just type language code into this block to make sure your runScript() is working properly.
 
 ## More Advanced
 Now that you have a basic implementation some more files can be covered.
