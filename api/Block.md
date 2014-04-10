@@ -7,6 +7,8 @@ Initialize both menu (template) blocks and instance (script) blocks, maintain th
 <a name="Block" href="Block#wiki-Block">#</a>
 wb.__Block__(*obj*)
 
+Registers a block and returns a HTML string for the block.
+
 ===
 
 <a name="blockDesc" href="Block#wiki-blockDesc">#</a>
@@ -21,6 +23,8 @@ wb.__blockRegistery__
 
 <a name="changeName" href="Block#wiki-changeName">#</a>
 wb.__changeName__(*event*)
+
+Renames a block.
 
 ===
 
