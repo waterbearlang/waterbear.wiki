@@ -33,7 +33,7 @@ Loads data from the server using a HTTP POST request.
 ===
 
 <a name="send" href="Ajax#wiki-send">#</a>
-ajax.__send__(*url*, *func*, *method*, *args*, *err*)
+ajax.__send__(*url*, *func*, *method*, *args*[, *err*])
 
 Perform an asynchronous HTTP (Ajax) request.
 
@@ -50,24 +50,28 @@ ajax.__serialize__(*f*)
 
 Encodes a set of form elements as a string for submission.
 
-* *f*: The form element.
+* *f*: The form element to be serialized.
 
 ===
 
 <a name="submit" href="Ajax#wiki-submit">#</a>
 ajax.__submit__(*url*, *elm*, *frm*)
 
+Serializes a form, loads data from the server using a HTTP POST request, and replaces the content of the element with the data.
+
 * *url*: A string containing the URL to which the request is sent.
-* *elm*: 
-* *frm*: 
+* *elm*: An element which will contain the response from the server.
+* *frm*: The form element to be serialized.
 
 ===
 
 <a name="update" href="Ajax#wiki-update">#</a>
 ajax.__update__(*url*, *elm*)
 
-* *url*: 
-* *elm*: 
+Loads data from the server using a HTTP GET request and replaces the content of the element with the data.
+
+* *url*: A string containing the URL to which the request is sent.
+* *elm*: An element which will contain the response from the server.
 
 ===
 
