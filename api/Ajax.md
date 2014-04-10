@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Ajax**
 
 <a name="get" href="Ajax#wiki-get">#</a>
-ajax.__get__(*url*, *func*, *err*)
+ajax.__get__(*url*, *func*[, *err*])
 
 Loads data from the server using a HTTP GET request.
 
