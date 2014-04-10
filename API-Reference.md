@@ -11,8 +11,8 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 * [ajax.post](Ajax#post) - Loads data from the server using a HTTP POST request.
 * [ajax.send](Ajax#send) - Perform an asynchronous HTTP (Ajax) request.
 * [ajax.serialize](Ajax#serialize) - Encodes a set of form elements as a string for submission.
-* [ajax.submit](Ajax#submit)
-* [ajax.update](Ajax#update)
+* [ajax.submit](Ajax#submit) - Serializes a form, loads data from the server using a HTTP POST request, and replaces the content of the element with the data.
+* [ajax.update](Ajax#update) - Loads data from the server using a HTTP GET request and replaces the content of the element with the data.
 * [ajax.x](Ajax#x) - Returns a browser-dependent Ajax object.
 
 ### [[Block]]
