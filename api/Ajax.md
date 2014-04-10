@@ -21,7 +21,7 @@ Loads data from the server using a HTTP GET request and returns the response tex
 ===
 
 <a name="post" href="Ajax#wiki-post">#</a>
-ajax.__post__(*url*, *func*, *args*, *err*)
+ajax.__post__(*url*, *func*, *args*[, *err*])
 
 Loads data from the server using a HTTP POST request.
 
