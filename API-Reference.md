@@ -17,10 +17,10 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Block]]
 
-* [wb.Block](Block#Block)
+* [wb.Block](Block#Block) - Registers a block and returns a HTML string for the block.
 * [wb.blockDesc](Block#blockDesc)
 * [wb.blockRegistery](Block#blockRegistery)
-* [wb.changeName](Block#changeName)
+* [wb.changeName](Block#changeName) - Renames a block.
 * [wb.cloneBlock](Block#cloneBlock)
 * [wb.codeFromBlock](Block#codeFromBlock)
 * [wb.registerSeqNum](Block#registerSeqNum)
