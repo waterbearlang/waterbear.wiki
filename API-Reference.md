@@ -6,18 +6,18 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Ajax]]
 
-* [ajax.get](Ajax#get) - Loads data from the server using a HTTP GET request.
-* [ajax.gets](Ajax#gets) - Loads data from the server using a HTTP GET request and returns the response text.
-* [ajax.post](Ajax#post) - Loads data from the server using a HTTP POST request.
-* [ajax.send](Ajax#send) - Perform an asynchronous HTTP (Ajax) request.
-* [ajax.serialize](Ajax#serialize) - Encodes a set of form elements as a string for submission.
-* [ajax.submit](Ajax#submit) - Serializes a form, loads data from the server using a HTTP POST request, and replaces the content of the element with the data.
-* [ajax.update](Ajax#update) - Loads data from the server using a HTTP GET request and replaces the content of the element with the data.
-* [ajax.x](Ajax#x) - Returns a browser-dependent Ajax object.
+* [ajax.get()](Ajax#get) - Loads data from the server using a HTTP GET request.
+* [ajax.gets()](Ajax#gets) - Loads data from the server using a HTTP GET request and returns the response text.
+* [ajax.post()](Ajax#post) - Loads data from the server using a HTTP POST request.
+* [ajax.send()](Ajax#send) - Perform an asynchronous HTTP (Ajax) request.
+* [ajax.serialize()](Ajax#serialize) - Encodes a set of form elements as a string for submission.
+* [ajax.submit()](Ajax#submit) - Serializes a form, loads data from the server using a HTTP POST request, and replaces the content of the element with the data.
+* [ajax.update()](Ajax#update) - Loads data from the server using a HTTP GET request and replaces the content of the element with the data.
+* [ajax.x()](Ajax#x) - Returns a browser-dependent Ajax object.
 
 ### [[Block]]
 
-* [wb.Block](Block#Block) - Registers a block and returns a HTML string for the block.
+* [wb.Block()](Block#Block) - Registers a block and returns a HTML string for the block.
 * [wb.blockDesc](Block#blockDesc)
 * [wb.blockRegistery](Block#blockRegistery)
 * [wb.changeName](Block#changeName) - Renames a block.
@@ -34,10 +34,10 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Event]]
 
-* [Event.on](Event#on) - Registers an event handler on the event target
-* [Event.once](Event#once) - Removes an event handler from the event target
-* [Event.off](Event#off) - Registers an event handler on the event target and removes it immediately after the event is fired
-* [Event.trigger](Event#trigger)
+* [Event.on()](Event#on) - Registers an event handler on the event target
+* [Event.once()](Event#once) - Removes an event handler from the event target
+* [Event.off()](Event#off) - Registers an event handler on the event target and removes it immediately after the event is fired
+* [Event.trigger()](Event#trigger)
 
 ### [[File]]
 
@@ -61,43 +61,43 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[UI]]
 
-* [wb.menu](UI#menu)
+* [wb.toggleState](UI#toggleState)
 
 ### [[Undo]]
 
-* [wb.history.add](Undo#history_add) - Adds an action to the undo stack.
-* [wb.history.clear](Undo#history_clear) - Clears the undo stack.
-* [wb.history.redo](Undo#history_redo) - Redoes an action.
-* [wb.history.undo](Undo#history_undo) - Undoes an action.
+* [wb.history.add()](Undo#history_add) - Adds an action to the undo stack.
+* [wb.history.clear()](Undo#history_clear) - Clears the undo stack.
+* [wb.history.redo()](Undo#history_redo) - Redoes an action.
+* [wb.history.undo()](Undo#history_undo) - Undoes an action.
 
 ### [[Util]]
 
-* [wb.area](Util#area) - Returns the area of an element.
-* [wb.closest](Util#closest) - Finds the nearest parent, or self, which matches selector.
-* [wb.containedBy](Util#containedBy) - Returns true if the rect of target is at least 90% contained by the rect of container
-* [wb.dist](Util#dist) - Returns the distance between two points using Pythagorean theorem.
-* [wb.elem](Util#elem) - Utility for dynamically creating DOM elements and structures.
-* [wb.find](Util#wb.find) - Returns the first descendant that matches selector.
-* [wb.findAll](Util#findAll) - Returns a (true) array of all descendants that match selector.
-* [wb.findChildren](Util#findChildren) - Finds all direct children which match selector as an array.
-* [wb.findChild](Util#findChild) - Finds the first child which matches selector.
-* [wb.hide](Util#hide) - Hides an element.
-* [wb.indexOf](Util#indexOf) - Returns the index of this element in a list of its parent's children.
-* [wb.jsonp](Util#jsonp) - minimal support for jsonp, should probably be replaced by a better library
+* [wb.area()](Util#area) - Returns the area of an element.
+* [wb.closest()](Util#closest) - Finds the nearest parent, or self, which matches selector.
+* [wb.containedBy()](Util#containedBy) - Returns true if the rect of target is at least 90% contained by the rect of container
+* [wb.dist()](Util#dist) - Returns the distance between two points using Pythagorean theorem.
+* [wb.elem()](Util#elem) - Utility for dynamically creating DOM elements and structures.
+* [wb.find()](Util#wb.find) - Returns the first descendant that matches selector.
+* [wb.findAll()](Util#findAll) - Returns a (true) array of all descendants that match selector.
+* [wb.findChildren()](Util#findChildren) - Finds all direct children which match selector as an array.
+* [wb.findChild()](Util#findChild) - Finds the first child which matches selector.
+* [wb.hide()](Util#hide) - Hides an element.
+* [wb.indexOf()](Util#indexOf) - Returns the index of this element in a list of its parent's children.
+* [wb.jsonp()](Util#jsonp) - minimal support for jsonp, should probably be replaced by a better library
 ## Note: global variable wb is initialized in the HTML before any javascript files are loaded (in template/template.html)
-* [wb.makeArray](Util#makeArray) - Turns an array-like into a true array.
-* [wb.matches](Util#matches) - Returns true if the element matches selector.
-* [wb.overlap](Util#overlap) - Returns the area of overlap between two elements.
-* [wb.overlapRect](Util#overlapRect) - Returns the area of overlap between two rects.
-* [wb.reposition](Util#reposition) - Moves an absolutely positioned element.
-* [wb.show](Util#show) - Shows a hidden element.
-* [wb.rect](Util#rect) - Utility for calling `elem.getBoundingClientRect()`.
-* [wb.resize](Util#resize) - Resizes a text input based on the length of its content.
+* [wb.makeArray()](Util#makeArray) - Turns an array-like into a true array.
+* [wb.matches()](Util#matches) - Returns true if the element matches selector.
+* [wb.overlap()](Util#overlap) - Returns the area of overlap between two elements.
+* [wb.overlapRect()](Util#overlapRect) - Returns the area of overlap between two rects.
+* [wb.reposition()](Util#reposition) - Moves an absolutely positioned element.
+* [wb.show()](Util#show) - Shows a hidden element.
+* [wb.rect()](Util#rect) - Utility for calling `elem.getBoundingClientRect()`.
+* [wb.resize()](Util#resize) - Resizes a text input based on the length of its content.
 
 ### [[UUID]]
 
-* [isUuid](UUID#isUuid) - Tests if the given value has a UUID format.
-* [uuid](UUID#uuid) - Returns a universally unique identifier as a string.
+* [isUuid()](UUID#isUuid) - Tests if the given value has a UUID format.
+* [uuid()](UUID#uuid) - Returns a universally unique identifier as a string.
 
 ### [[Workspace]]
 
