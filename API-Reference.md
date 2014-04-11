@@ -37,7 +37,7 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 * [Event.on()](Event#on) - Registers an event handler on the event target
 * [Event.once()](Event#once) - Removes an event handler from the event target
 * [Event.off()](Event#off) - Registers an event handler on the event target and removes it immediately after the event is fired
-* [Event.trigger()](Event#trigger)
+* [Event.trigger()](Event#trigger) - Execute all handlers and behaviors attached to the matched elements for the given event type.
 
 ### [[File]]
 
