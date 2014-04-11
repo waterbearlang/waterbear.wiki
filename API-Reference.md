@@ -30,7 +30,7 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Drag]]
 
-* [wb.initializeDragHandlers](Drag#initializeDragHandlers)
+* [wb.initializeDragHandlers](Drag#initializeDragHandlers) - Registers events for draggin blocks.
 
 ### [[Event]]
 
