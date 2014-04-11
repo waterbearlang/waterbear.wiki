@@ -42,6 +42,8 @@ Registers an event handler on the event target and removes it immediately after 
 <a name="trigger" href="Event#wiki-trigger">#</a>
 Event.__trigger__(*elemOrSelector*, *eventname*, *data*)
 
+Executes all handlers and behaviors attached to the matched elements for the given event type.
+
 * *elemOrSelector*: 
 * *eventname*: 
 * *data*: 
