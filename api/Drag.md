@@ -6,3 +6,5 @@ Waterbear has some fairly specific drag-and-drop requirements, and has to work a
 
 <a name="initializeDragHandlers" href="Drag#wiki-initializeDragHandlers">#</a>
 wb.__initializeDragHandlers__()
+
+Registers events for draggin blocks.
