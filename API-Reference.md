@@ -61,7 +61,9 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[UI]]
 
-* [wb.toggleState](UI#toggleState)
+* [wb.menu](UI#menu)
+* [wb.populateMenu](UI#populateMenu)
+* [wb.l10nHalfDone](l10nHalfDone)
 
 ### [[Undo]]
 
