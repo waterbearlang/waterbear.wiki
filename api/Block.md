@@ -14,6 +14,18 @@ Registers a block and returns a HTML string for the block.
 <a name="blockDesc" href="Block#wiki-blockDesc">#</a>
 wb.__blockDesc__(*block*)
 
+Returns the descriptor for the block.
+
+* *block*: 
+
+The descriptor has the following properties:
+
+* id: ID of the block.
+* scopeId: ID of the scope.
+* scriptId: ID of the script.
+* sockets: List of sockets?
+```
+
 ===
 
 <a name="blockRegistery" href="Block#wiki-blockRegistery">#</a>
