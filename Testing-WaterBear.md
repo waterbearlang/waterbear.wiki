@@ -80,11 +80,11 @@ The purpose of testing is to find bugs.
 If the tests reveal a bug, look at the given information
 and file the bug is coming from and attempt to deduce why it is happening and fix it.
 If the fix is not obvious, ask for help on the irc. Every one is happy to help.
-Happy Testing!
+Happy Testing! Please feel free to add any tests that are deemed necessary for finding bugs.
 
 ### Small Tips
 
 * If you find that *_runtime.js depends on a value generated at runtime, from the window object, another file
  create stubs for that needed value. 
 * Only load browsers that you can use
-* You can run the mocha tests without using Karma with mocha testfile.js
+* This framework can currently only tests pure JS files. In the future tests for the GUI may be added.
