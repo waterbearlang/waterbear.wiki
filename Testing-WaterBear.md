@@ -17,19 +17,24 @@ once all of the dev dependency packages are installed you should continue to the
 WaterBear uses [mocha](http://visionmedia.github.io/mocha/) as a testing framework.
 Mocha is simple and easy to use. Mocha is a javascript test framework that can be used for synchronous and asynchronous testing. All mocha test cases are run serially and in conjunction with Mocha we use assertion libraries like [chai](http://chaijs.com) and [sinon for stubs and spies](http://sinonjs.org).
 
-A small mocha example using chai would be:
-
-`describe("File Test Suite", function(){`
-    `it("Create File", function(){`
-     `// some code to attempt and test file creation`
-    `});`
-
-   `it("Delete File", function() {`
-   `// some code to attempt test file deletion.`
-   `});`
-`});`
+A small mocha test file example with chai assertion library would be:
+```
+describe("File Test Suite", function(){
+   it("Create File", function(){
+        // some code to attempt and test file creation
+        assert.isNotNull(file, 'file should not be null');
+   });
+   it("Delete File", function() {
+        // some code to attempt test file deletion.
+        assert.isNull(file, 'error message');
+   });
+});
+```
 ## Karma
+[karma](http://karma-runner.github.io/) is the test runner that is used for Waterbear. Karma allows a developer to run multiple instances of mocha files across multiple browsers allowing us to test Waterbear across all major browsers. This way you can find bugs that only work on certain platforms. Mobile devices can even connect to an instance of karma by loading accessing the same IP address and port number that the Karma server is using.
 
+Karma is the program that will load all files that you want to test using the _karma.conf.js_ It is in the karma.conf.js that all the parameters of testing is defined. It will load the frameworks like mocha, chai, and sinon, it will define how to report the test results, level of logging, the port number the server will use, the browsers to load, and which files to watch changes for. Whenever a watched file is changed (and the feature is not disabled) the tests will be run again.
+More information on karma.conf.js can be found [here](http://karma-runner.github.io/0.12/config/configuration-file.html).
 ## How to Create a Test File
 
 ## How to Run Tests
