@@ -5,25 +5,25 @@ Utilities for handling event delegation, normalization between touch and mouse/t
 ***
 
 <a name="on" href="Event#wiki-on">#</a>
-Event.__on__(*elem*, *eventname*, *selector*, *handler*, *onceOnly*)
+Event.__on__(*elem*, *eventname*, *selector*, *handler*[, *onceOnly*])
 
-Registers an event handler on the event target.
+Attaches an event handler function for one or more events to the selected elements.
 
-* *elem*: 
-* *eventname*: 
-* *handler*: 
-* *onceOnly*: 
+* *elem*: The elements that will have the event attached.
+* *eventname*: A string representing the event type to listen for.
+* *handler*: A function to execute when the event is triggered.
+* *onceOnly*: `true` if the event is only handled once; `false` otherwise.
 
 ===
 
 <a name="off" href="Event#wiki-off">#</a>
 Event.__off__(*elem*, *eventname*, *handler*)
 
-Removes an event handler from the event target.
+Removes an event handler.
 
-* *elem*: 
-* *eventname*: 
-* *handler*: 
+* *elem*: The elements that will have the event removed.
+* *eventname*: A string representing the event type being removed.
+* *handler*: The handler to be removed.
 
 ===
 
@@ -32,8 +32,8 @@ Event.__once__(*elem*, *eventname*, *selector*, *handler*)
 
 Registers an event handler on the event target and removes it immediately after the event is fired.
 
-* *elem*: 
-* *eventname*: 
+* *elem*: The elements that will have the event attached.
+* *eventname*: A string representing the event type to listen for once.
 * *selector*: 
 * *handler*: 
 
@@ -44,6 +44,6 @@ Event.__trigger__(*elemOrSelector*, *eventname*, *data*)
 
 Executes all handlers and behaviors attached to the matched elements for the given event type.
 
-* *elemOrSelector*: 
-* *eventname*: 
+* *elemOrSelector*: The elements that will have the event triggered.
+* *eventname*: A string representing the event type to be triggered.
 * *data*: 
