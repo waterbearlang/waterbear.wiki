@@ -38,6 +38,16 @@ More information on karma.conf.js can be found [here](http://karma-runner.github
 ## How to Create a Test File
 
 ## How to Run Tests
+Running the tests are easy.
+You must call karma with the config file
+
+`karma karma.conf.js`
+
+or you can use 
+
+`make test`
+
+which should work too.
 
 ###Small Tips
 
