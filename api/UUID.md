@@ -7,6 +7,8 @@ Tests if the given value has a UUID format.
 
 * *value*: A string to be checked.
 
+===
+
 <a name="uuid" href="Util#wiki-uuid">#</a>
 wb.__uuid__()
 
