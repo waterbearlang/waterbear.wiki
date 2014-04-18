@@ -7,6 +7,8 @@ This is where the IDE is defined and implemented, built around the framework pro
 <a name="clearScripts" href="Workspace#wiki-clearScripts">#</a>
 wb.__clearScripts__(*event*, *force*)
 
+Clears the scripts workspace.
+
 * *event*: 
 * *force*: `true` for clearing the script without prompt; `false` otherwise.
 
@@ -14,6 +16,8 @@ wb.__clearScripts__(*event*, *force*)
 
 <a name="createWorkspace" href="Workspace#wiki-createWorkspace">#</a>
 wb.__createWorkspace__(*name*)
+
+Creates a new empty workspace.
 
 * *name*: Name of the workspace.
 
