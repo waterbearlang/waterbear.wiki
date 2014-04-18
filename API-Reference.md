@@ -103,8 +103,8 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Workspace]]
 
-* [wb.clearScripts](Workspace#clearScripts)
-* [wb.createWorkspace](Workspace#createWorkspace)
+* [wb.clearScripts](Workspace#clearScripts) - Clears the scripts workspace.
+* [wb.createWorkspace](Workspace#createWorkspace) - Creates a new empty workspace.
 * [wb.historySwitchState](Workspace#historySwitchState)
 * [wb.language](Workspace#language)
 * [wb.loaded](Workspace#loaded)
