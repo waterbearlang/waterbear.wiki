@@ -23,10 +23,10 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 * [wb.changeName](Block#changeName) - Renames a block.
 * [wb.cloneBlock](Block#cloneBlock)
 * [wb.codeFromBlock](Block#codeFromBlock)
-* [wb.registerSeqNum](Block#registerSeqNum)
-* [wb.resetSeqNum](Block#resetSeqNum)
 * [wb.getSockets](Block#getSockets)
 * [wb.getSocketValue](Block#getSocketValue)
+* [wb.registerSeqNum](Block#registerSeqNum) - Sets sequence number to a specific value.
+* [wb.resetSeqNum](Block#resetSeqNum) - Resets sequence number to 0.
 
 ### [[Drag]]
 
