@@ -18,7 +18,7 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 ### [[Block]]
 
 * [wb.Block()](Block#Block) - Registers a block and returns a HTML string for the block.
-* [wb.blockDesc](Block#blockDesc)
+* [wb.blockDesc](Block#blockDesc) - Returns the descriptor for the block.
 * [wb.blockRegistery](Block#blockRegistery)
 * [wb.changeName](Block#changeName) - Renames a block.
 * [wb.cloneBlock](Block#cloneBlock)
