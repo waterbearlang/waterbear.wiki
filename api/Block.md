@@ -18,14 +18,6 @@ Returns the descriptor for the block.
 
 * *block*: 
 
-The descriptor has the following properties:
-
-* id: ID of the block.
-* scopeId: ID of the scope.
-* scriptId: ID of the script.
-* sockets: List of sockets?
-```
-
 ===
 
 <a name="blockRegistery" href="Block#wiki-blockRegistery">#</a>
@@ -50,20 +42,32 @@ wb.__codeFromBlock__(*block*)
 
 ===
 
+<a name="getSockets" href="Block#wiki-getSockets">#</a>
+wb.__getSockets__()
+
+Returns an array of sockets.
+
+===
+
+<a name="getSocketValue" href="Block#wiki-getSocketValue">#</a>
+wb.__getSocketValue__(*socket*)
+
+Returns the value of a socket.
+
+* *socket*:
+
+===
+
 <a name="registerSeqNum" href="Block#wiki-registerSeqNum">#</a>
 wb.__registerSeqNum__(*seqNum*)
+
+Sets sequence number to a specific value.
+
+* *seqNum*: The new sequence number.
 
 ===
 
 <a name="resetSeqNum" href="Block#wiki-resetSeqNum">#</a>
 wb.__resetSeqNum__()
 
-===
-
-<a name="getSockets" href="Block#wiki-getSockets">#</a>
-wb.__getSockets__()
-
-===
-
-<a name="getSocketValue" href="Block#wiki-getSocketValue">#</a>
-wb.__getSocketValue__(*socket*)
+Resets sequence number to 0.
