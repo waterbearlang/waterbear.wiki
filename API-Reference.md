@@ -62,8 +62,8 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 ### [[UI]]
 
 * [wb.menu](UI#menu) - A HTML element representing the menu.
-* [wb.populateMenu](UI#populateMenu) - Initializes the menu with the default language data.
-* [wb.l10nHalfDone](l10nHalfDone)
+* [wb.populateMenu](UI#populateMenu) - Initializes the menu with the default localization data.
+* [wb.l10nHalfDone](l10nHalfDone) - A boolean value representing whether the system has finished initializing localization data.
 
 ### [[Undo]]
 
@@ -106,6 +106,6 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 * [wb.clearScripts](Workspace#clearScripts) - Clears the scripts workspace.
 * [wb.createWorkspace](Workspace#createWorkspace) - Creates a new empty workspace.
 * [wb.historySwitchState](Workspace#historySwitchState) - Stores the current state and switches to the new state.
-* [wb.language](Workspace#language) - A string containing the current language code.
+* [wb.language](Workspace#language) - A string containing the current localization language code.
 * [wb.loaded](Workspace#loaded) - A boolean value representing whether the script has been loaded.
 * [wb.wireUpWorkspace](Workspace#wireUpWorkspace) - Sets the workspace to a specific value.
