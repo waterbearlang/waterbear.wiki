@@ -19,12 +19,12 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 * [wb.Block()](Block#Block) - Registers a block and returns a HTML string for the block.
 * [wb.blockDesc](Block#blockDesc) - Returns the descriptor for the block.
-* [wb.blockRegistery](Block#blockRegistery)
+* [wb.blockRegistery](Block#blockRegistery) - Registers a block with the block descriptor.
 * [wb.changeName](Block#changeName) - Renames a block.
-* [wb.cloneBlock](Block#cloneBlock)
-* [wb.codeFromBlock](Block#codeFromBlock)
-* [wb.getSockets](Block#getSockets)
-* [wb.getSocketValue](Block#getSocketValue)
+* [wb.cloneBlock](Block#cloneBlock) - Makes a copy of the block.
+* [wb.codeFromBlock](Block#codeFromBlock) - Returns the code for a specific block.
+* [wb.getSockets](Block#getSockets) - Returns an array of all the sockets in a block.
+* [wb.getSocketValue](Block#getSocketValue) - Returns the value in a socket.
 * [wb.registerSeqNum](Block#registerSeqNum) - Sets sequence number to a specific value.
 * [wb.resetSeqNum](Block#resetSeqNum) - Resets sequence number to 0.
 
@@ -41,18 +41,18 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[File]]
 
-* [wb.createDownloadUrl](File#createDownloadUrl)
-* [wb.getFiles](File#getFiles)
-* [wb.loadCurrentScripts](File#loadCurrentScripts)
-* [wb.loadRecentGists](File#loadRecentGists)
-* [wb.loadScriptsFromFilesystem](File#loadScriptsFromFilesystem)
-* [wb.loadScriptsFromGistId](File#loadScriptsFromGistId)
-* [wb.saveCurrentScripts](File#saveCurrentScripts)
-* [wb.saveCurrentScriptsToGist](File#saveCurrentScriptsToGist)
+* [wb.createDownloadUrl](File#createDownloadUrl) - Creates a URL for the current scripts.
+* [wb.getFiles](File#getFiles) - Gets the existing scripts from drag-and-drop event and loads the first scripts.
+* [wb.loadCurrentScripts](File#loadCurrentScripts) - Loads the scripts from a parsed query object.
+* [wb.loadRecentGists](File#loadRecentGists) - Populates the gist submenu with recent gists.
+* [wb.loadScriptsFromFilesystem](File#loadScriptsFromFilesystem) - Loads the existing scripts from filesystem.
+* [wb.loadScriptsFromGistId](File#loadScriptsFromGistId) - Loads the existing scripts from gist.
+* [wb.saveCurrentScripts](File#saveCurrentScripts) - Saves the current scripts to local storage.
+* [wb.saveCurrentScriptsToGist](File#saveCurrentScriptsToGist) - Saves the current scripts to gist.
 
 ### [[Menu]]
 
-* [wb.toggleState](Menu#toggleState)
+* [wb.toggleState](Menu#toggleState) - A read-only object containing the toggle state of the toggleable items.
 
 ### [[QueryParams]]
 
@@ -61,8 +61,8 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[UI]]
 
-* [wb.menu](UI#menu)
-* [wb.populateMenu](UI#populateMenu)
+* [wb.menu](UI#menu) - A HTML element representing the menu.
+* [wb.populateMenu](UI#populateMenu) - Initializes the menu with the default language data.
 * [wb.l10nHalfDone](l10nHalfDone)
 
 ### [[Undo]]
