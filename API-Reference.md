@@ -85,8 +85,7 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 * [wb.findChild()](Util#findChild) - Finds the first child which matches selector.
 * [wb.hide()](Util#hide) - Hides an element.
 * [wb.indexOf()](Util#indexOf) - Returns the index of this element in a list of its parent's children.
-* [wb.jsonp()](Util#jsonp) - minimal support for jsonp, should probably be replaced by a better library
-## Note: global variable wb is initialized in the HTML before any javascript files are loaded (in template/template.html)
+* [wb.jsonp()](Util#jsonp) - Minimal support for jsonp.
 * [wb.makeArray()](Util#makeArray) - Turns an array-like into a true array.
 * [wb.matches()](Util#matches) - Returns true if the element matches selector.
 * [wb.overlap()](Util#overlap) - Returns the area of overlap between two elements.
