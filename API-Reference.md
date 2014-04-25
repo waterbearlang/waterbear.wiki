@@ -56,8 +56,8 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[QueryParams]]
 
-* [wb.queryParamsToUrl](QueryParams#queryParamsToUrl)
-* [wb.urlToQueryParams](QueryParams#urlToQueryParams)
+* [wb.queryParamsToUrl](QueryParams#queryParamsToUrl) - Returns an encoded URL string from query parameters.
+* [wb.urlToQueryParams](QueryParams#urlToQueryParams) - Returns an object containing the query parameters from a URL.
 
 ### [[UI]]
 
@@ -105,7 +105,7 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 * [wb.clearScripts](Workspace#clearScripts) - Clears the scripts workspace.
 * [wb.createWorkspace](Workspace#createWorkspace) - Creates a new empty workspace.
-* [wb.historySwitchState](Workspace#historySwitchState)
-* [wb.language](Workspace#language)
-* [wb.loaded](Workspace#loaded)
-* [wb.wireUpWorkspace](Workspace#wireUpWorkspace)
+* [wb.historySwitchState](Workspace#historySwitchState) - Stores the current state and switches to the new state.
+* [wb.language](Workspace#language) - A string containing the current language code.
+* [wb.loaded](Workspace#loaded) - A boolean value representing whether the script has been loaded.
+* [wb.wireUpWorkspace](Workspace#wireUpWorkspace) - Sets the workspace to a specific value.
