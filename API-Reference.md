@@ -18,19 +18,19 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 ### [[Block]]
 
 * [wb.Block()](Block#Block) - Registers a block and returns a HTML string for the block.
-* [wb.blockDesc](Block#blockDesc) - Returns the descriptor for the block.
+* [wb.blockDesc()](Block#blockDesc) - Returns the descriptor for the block.
 * [wb.blockRegistery](Block#blockRegistery) - An object containing all the registered blocks.
-* [wb.changeName](Block#changeName) - Renames a block.
-* [wb.cloneBlock](Block#cloneBlock) - Makes a copy of the block.
-* [wb.codeFromBlock](Block#codeFromBlock) - Returns the code for a specific block.
-* [wb.getSockets](Block#getSockets) - Returns an array of all the sockets in a block.
-* [wb.getSocketValue](Block#getSocketValue) - Returns the value in a socket.
-* [wb.registerSeqNum](Block#registerSeqNum) - Sets sequence number to a specific value.
-* [wb.resetSeqNum](Block#resetSeqNum) - Resets sequence number to 0.
+* [wb.changeName()](Block#changeName) - Renames a block.
+* [wb.cloneBlock()](Block#cloneBlock) - Makes a copy of the block.
+* [wb.codeFromBlock()](Block#codeFromBlock) - Returns the code for a specific block.
+* [wb.getSockets()](Block#getSockets) - Returns an array of all the sockets in a block.
+* [wb.getSocketValue()](Block#getSocketValue) - Returns the value in a socket.
+* [wb.registerSeqNum()](Block#registerSeqNum) - Sets sequence number to a specific value.
+* [wb.resetSeqNum()](Block#resetSeqNum) - Resets sequence number to 0.
 
 ### [[Drag]]
 
-* [wb.initializeDragHandlers](Drag#initializeDragHandlers) - Registers events for dragging blocks.
+* [wb.initializeDragHandlers()](Drag#initializeDragHandlers) - Registers events for dragging blocks.
 
 ### [[Event]]
 
@@ -41,14 +41,14 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[File]]
 
-* [wb.createDownloadUrl](File#createDownloadUrl) - Creates a URL for the current scripts.
-* [wb.getFiles](File#getFiles) - Gets the existing scripts from drag-and-drop event and loads the first scripts.
-* [wb.loadCurrentScripts](File#loadCurrentScripts) - Loads the scripts from a parsed query object.
-* [wb.loadRecentGists](File#loadRecentGists) - Populates the gist submenu with recent gists.
-* [wb.loadScriptsFromFilesystem](File#loadScriptsFromFilesystem) - Loads the existing scripts from filesystem.
-* [wb.loadScriptsFromGistId](File#loadScriptsFromGistId) - Loads the existing scripts from gist.
-* [wb.saveCurrentScripts](File#saveCurrentScripts) - Saves the current scripts to local storage.
-* [wb.saveCurrentScriptsToGist](File#saveCurrentScriptsToGist) - Saves the current scripts to gist.
+* [wb.createDownloadUrl()](File#createDownloadUrl) - Creates a URL for the current scripts.
+* [wb.getFiles()](File#getFiles) - Gets the existing scripts from drag-and-drop event and loads the first scripts.
+* [wb.loadCurrentScripts()](File#loadCurrentScripts) - Loads the scripts from a parsed query object.
+* [wb.loadRecentGists()](File#loadRecentGists) - Populates the gist submenu with recent gists.
+* [wb.loadScriptsFromFilesystem()](File#loadScriptsFromFilesystem) - Loads the existing scripts from filesystem.
+* [wb.loadScriptsFromGistId()](File#loadScriptsFromGistId) - Loads the existing scripts from gist.
+* [wb.saveCurrentScripts()](File#saveCurrentScripts) - Saves the current scripts to local storage.
+* [wb.saveCurrentScriptsToGist()](File#saveCurrentScriptsToGist) - Saves the current scripts to gist.
 
 ### [[Menu]]
 
@@ -56,13 +56,13 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[QueryParams]]
 
-* [wb.queryParamsToUrl](QueryParams#queryParamsToUrl) - Returns an encoded URL string from query parameters.
-* [wb.urlToQueryParams](QueryParams#urlToQueryParams) - Returns an object containing the query parameters from a URL.
+* [wb.queryParamsToUrl()](QueryParams#queryParamsToUrl) - Returns an encoded URL string from query parameters.
+* [wb.urlToQueryParams()](QueryParams#urlToQueryParams) - Returns an object containing the query parameters from a URL.
 
 ### [[UI]]
 
 * [wb.menu](UI#menu) - A HTML element representing the menu.
-* [wb.populateMenu](UI#populateMenu) - Initializes the menu with the default localization data.
+* [wb.populateMenu()](UI#populateMenu) - Initializes the menu with the default localization data.
 * [wb.l10nHalfDone](l10nHalfDone) - A boolean value representing whether the system has finished initializing localization data.
 
 ### [[Undo]]
@@ -102,9 +102,9 @@ This is the implementation of Waterbear. It pulls the libraries and the plugins 
 
 ### [[Workspace]]
 
-* [wb.clearScripts](Workspace#clearScripts) - Clears the scripts workspace.
-* [wb.createWorkspace](Workspace#createWorkspace) - Creates a new empty workspace.
-* [wb.historySwitchState](Workspace#historySwitchState) - Stores the current state and switches to the new state.
+* [wb.clearScripts()](Workspace#clearScripts) - Clears the scripts workspace.
+* [wb.createWorkspace()](Workspace#createWorkspace) - Creates a new empty workspace.
+* [wb.historySwitchState()](Workspace#historySwitchState) - Stores the current state and switches to the new state.
 * [wb.language](Workspace#language) - A string containing the current localization language code.
 * [wb.loaded](Workspace#loaded) - A boolean value representing whether the script has been loaded.
-* [wb.wireUpWorkspace](Workspace#wireUpWorkspace) - Sets the workspace to a specific value.
+* [wb.wireUpWorkspace()](Workspace#wireUpWorkspace) - Sets the workspace to a specific value.
