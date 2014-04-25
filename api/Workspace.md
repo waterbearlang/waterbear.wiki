@@ -26,6 +26,8 @@ Creates a new empty workspace.
 <a name="historySwitchState" href="Workspace#wiki-historySwitchState">#</a>
 wb.__historySwitchState__(*state*, *clearFiles*)
 
+Stores the current state and switches to the new state.
+
 * *state*: 
 * *clearFiles*: 
 
@@ -33,6 +35,8 @@ wb.__historySwitchState__(*state*, *clearFiles*)
 
 <a name="wireUpWorkspace" href="Workspace#wiki-wireUpWorkspace">#</a>
 wb.__wireUpWorkspace__(*workspace*)
+
+Sets the workspace to a specific value.
 
 * *workspace*: 
 
