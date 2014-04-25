@@ -23,6 +23,8 @@ Returns the descriptor for the block.
 <a name="blockRegistery" href="Block#wiki-blockRegistery">#</a>
 wb.__blockRegistery__
 
+An object containing all the registered blocks.
+
 ===
 
 <a name="changeName" href="Block#wiki-changeName">#</a>
@@ -30,29 +32,39 @@ wb.__changeName__(*event*)
 
 Renames a block.
 
+* *event*:
+
 ===
 
 <a name="cloneBlock" href="Block#wiki-cloneBlock">#</a>
 wb.__cloneBlock__(*block*)
+
+Makes a copy of the block.
+
+* *block*:
 
 ===
 
 <a name="codeFromBlock" href="Block#wiki-codeFromBlock">#</a>
 wb.__codeFromBlock__(*block*)
 
+Returns the code for a specific block.
+
+* *block*:
+
 ===
 
 <a name="getSockets" href="Block#wiki-getSockets">#</a>
 wb.__getSockets__()
 
-Returns an array of sockets.
+Returns an array of all the sockets in a block.
 
 ===
 
 <a name="getSocketValue" href="Block#wiki-getSocketValue">#</a>
 wb.__getSocketValue__(*socket*)
 
-Returns the value of a socket.
+Returns the value in a socket.
 
 * *socket*:
 
