@@ -35,7 +35,7 @@ Registers an event handler on the event target and removes it immediately after 
 * *elem*: The elements that will have the event attached.
 * *eventname*: A string representing the event type to listen for once.
 * *selector*: 
-* *handler*: 
+* *handler*: A function to execute when the event is triggered.
 
 ===
 
