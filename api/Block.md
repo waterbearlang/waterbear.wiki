@@ -7,7 +7,9 @@ Initialize both menu (template) blocks and instance (script) blocks, maintain th
 <a name="Block" href="Block#wiki-Block">#</a>
 wb.__Block__(*obj*)
 
-Registers a block and returns a HTML string for the block.
+Registers a block and returns a DOM element for the block.
+
+* *obj*: A block object.
 
 ===
 
@@ -16,7 +18,7 @@ wb.__blockDesc__(*block*)
 
 Returns the descriptor for the block.
 
-* *block*: 
+* *block*: A block object.
 
 ===
 
@@ -32,7 +34,7 @@ wb.__changeName__(*event*)
 
 Renames a block.
 
-* *event*:
+* *event*: An event triggered by the block to be renamed.
 
 ===
 
@@ -41,7 +43,7 @@ wb.__cloneBlock__(*block*)
 
 Makes a copy of the block.
 
-* *block*:
+* *block*: A HTML element representing the block to be cloned.
 
 ===
 
@@ -50,7 +52,7 @@ wb.__codeFromBlock__(*block*)
 
 Returns the code for a specific block.
 
-* *block*:
+* *block*: A HTML element representing the block.
 
 ===
 
