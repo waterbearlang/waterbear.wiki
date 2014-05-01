@@ -46,4 +46,4 @@ Executes all handlers and behaviors attached to the matched elements for the giv
 
 * *elemOrSelector*: The elements that will have the event triggered.
 * *eventname*: A string representing the event type to be triggered.
-* *data*: 
+* *data*: An object providing custom information about the event.
