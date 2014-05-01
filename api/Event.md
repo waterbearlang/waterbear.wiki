@@ -22,6 +22,7 @@ Attaches an event handler function for one or more events to the selected elemen
 
 * *elem*: The elements that will have the event attached.
 * *eventname*: A string representing the event type to listen for.
+* *selector*: A selector that the handler executes on.
 * *handler*: A function to execute when the event is triggered.
 * *onceOnly*: `true` if the event is only handled once; `false` otherwise.
 
@@ -34,7 +35,7 @@ Registers an event handler on the event target and removes it immediately after 
 
 * *elem*: The elements that will have the event attached.
 * *eventname*: A string representing the event type to listen for once.
-* *selector*: 
+* *selector*: A selector that the handler executes on
 * *handler*: A function to execute when the event is triggered.
 
 ===
