@@ -9,7 +9,7 @@ wb.__clearScripts__(*event*, *force*)
 
 Clears the scripts workspace.
 
-* *event*: 
+* *event*: The event that triggered this function.
 * *force*: `true` for clearing the script without prompt; `false` otherwise.
 
 ===
@@ -28,8 +28,8 @@ wb.__historySwitchState__(*state*, *clearFiles*)
 
 Stores the current state and switches to the new state.
 
-* *state*: 
-* *clearFiles*: 
+* *state*: The new state to switch to.
+* *clearFiles*: A boolean value for clearing the existing Gist and example.
 
 ===
 
@@ -38,6 +38,6 @@ wb.__wireUpWorkspace__(*workspace*)
 
 Sets the workspace to a specific value.
 
-* *workspace*: 
+* *workspace*: The new workspace object.
 
 ===
