@@ -9,7 +9,7 @@ wb.__queryParamsToUrl__(*params*)
 
 Returns an encoded URL string from query parameters.
 
-* *params*:
+* *params*: The query parameters object to be converted to URL.
 
 ===
 
@@ -18,4 +18,4 @@ wb.__urlToQueryParams__(*url*)
 
 Returns an object containing the query parameters from a URL.
 
-* *url*:
+* *url*: The URL string to be converted to query parameters object.
