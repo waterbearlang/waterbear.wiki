@@ -10,7 +10,7 @@ Waterbear now has support for inputting local files (particularly CSV files) for
   1. [Machine Learning](Data-Processing#machine-learning)
     1. [k-Nearest Neighbors (kNN) Algorithm](Data-Processing#k-nearest-neighbors-knn-algorithm)
     1. [kNN in Waterbear](Data-Processing#knn-in-waterbear)
-3. [Example walkthrough: What Coffee Should I Drink?](Data-Processing#example-walkthrough-what-coffee-should-i-drink)
+3. [Example Walkthrough: What Coffee Should I Drink?](Data-Processing#example-walkthrough-what-coffee-should-i-drink)
   1. [The Idea](Data-Processing#the-idea)
   1. [Initialize the Data](Data-Processing#initialize-the-data)
   1. [Prompt the User](Data-Processing#prompt-the-user)
@@ -98,11 +98,11 @@ The only difference between this block and the unweighed kNN block is the way th
 
 In this case, "sunflower" receives a vote of weight (1/0.02)=50, while "rose" receives a vote of weight (1/2.1)+(1/4.3)+(1/3.0)=1.042. So although more of the k nearest neighbors are labeled "rose", the sole nearest neighbor labeled "sunflower" is so close attribute-wise to the flower in your hand that its vote is "worth more", and thus your flower ought to be labeled "sunflower".
 
-## Example walkthrough: What Coffee Should I Drink?
+## Example Walkthrough: What Coffee Should I Drink?
 ### The Idea
 The aforementioned flower example is quite contrived. We can understand if running to Waterbear isn't your gut reaction when picking up an unidentified flower. But there are plenty of cool things one can do with the CSV uploading and machine learning capabilities of Waterbear. One such example is a script that recommends a specific type of coffee to a user (machine learning is often used in recommendation systems like those in Netflix and Amazon). 
 
-The following example is inspired from Buzzfeed quizzes (example [here](http://www.buzzfeed.com/jessicamisener/which-ivy-league-school-should-you-attend)). The format is: the user is asked a few questions -- some silly -- and based on their answers, they are recommended a cup of coffee that suits their personality types (with a message explaining why). A mapping from personality type to coffee type can be found [here](http://thedoghousediaries.com/5053). 
+The following example is inspired from Buzzfeed quizzes (example [here](http://www.buzzfeed.com/jessicamisener/which-ivy-league-school-should-you-attend)). The format is: the user is asked a few questions -- some silly -- and based on their answers, they are recommended a cup of coffee that suits their personality types (with a message explaining why). A mapping from personality type to coffee type can be found [here](http://thedoghousediaries.com/5053). The fully functioning example can be found in the "Examples" drop-down of Waterbear under the name "Coffee Quiz".
 
 How can machine learning come into play with a quiz like this? Consider letting the user's quiz answers form an attribute vector. And, suppose we've already surveyed many coffee drinkers, asking them to answer the quiz questions and then specify their go-to type of coffee. The answers from the surveyed people are their attribute vectors, and the specified type of coffee is the label. Altogether, the survey data is our training set, and new users taking the survey correspond to new test points to be classified after completing the quiz. In order to use Waterbear's kNN blocks, we format our questions to require answers on a scale from 1-10, which allows us to use Euclidean distance as a similarity score. 
 
