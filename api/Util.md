@@ -9,7 +9,7 @@ wb.__area__(*elem*)
 
 Returns the area of an element.
 
-* *elem*: 
+* *elem*: The element which area will be calculated.
 
 ===
 
@@ -18,8 +18,8 @@ wb.__closest__(*elem*, *selector*)
 
 Finds the nearest parent, or self, which matches selector.
 
-* *elem*: 
-* *selector*: 
+* *elem*: The parent element.
+* *selector*: A selector for filtering out elements with specific patterns.
 
 ===
 
@@ -28,8 +28,8 @@ wb.__containedBy__(*target*, *container*)
 
 Returns true if the rect of target is at least 90% contained by the rect of container.
 
-* *target*: 
-* *container*: 
+* *target*: The target element.
+* *container*: The container element.
 
 ===
 
@@ -38,10 +38,10 @@ wb.__dist__(*x1*, *y1*, *x2*, *y2*)
 
 Returns the distance between two points using Pythagorean theorem.
 
-* *x1*: 
-* *y1*: 
-* *x2*: 
-* *y2*: 
+* *x1*: X coordinate of the first point.
+* *y1*: Y coordinate of the first point.
+* *x2*: X coordinate of the second point.
+* *y2*: Y coordinate of the second point.
 
 ===
 
@@ -50,9 +50,9 @@ wb.__elem__(*name*, *attributes*, *children*)
 
 Utility for dynamically creating DOM elements and structures.
 
-* *name*: 
-* *attributes*: 
-* *children*: 
+* *name*: The tag name.
+* *attributes*: An array of attributes in the element.
+* *children*: The children elements.
 
 ===
 
@@ -61,8 +61,8 @@ wb.__find__(*elem*, *selector*)
 
 Returns the first descendant that matches selector.
 
-* *elem*: 
-* *selector*: 
+* *elem*: The parent element.
+* *selector*: A selector for filtering out elements with specific patterns.
 
 ===
 
@@ -71,8 +71,8 @@ wb.__findAll__(*elem*, *selector*)
 
 Returns a (true) array of all descendants that match selector.
 
-* *elem*: 
-* *selector*: 
+* *elem*: The parent element.
+* *selector*: A selector for filtering out elements with specific patterns.
 
 ===
 
@@ -81,8 +81,8 @@ wb.__findChild__(*elem*, *selector*)
 
 Finds the first child which matches selector.
 
-* *elem*: 
-* *selector*: 
+* *elem*: The parent element.
+* *selector*: A selector for filtering out elements with specific patterns.
 
 ===
 
@@ -91,8 +91,8 @@ wb.__findChildren__(*elem*, *selector*)
 
 Finds all direct children which match selector as an array.
 
-* *elem*: 
-* *selector*: 
+* *elem*: The parent element.
+* *selector*: A selector for filtering out elements with specific patterns.
 
 ===
 
@@ -108,17 +108,7 @@ wb.__indexOf__(*elem*)
 
 Returns the index of this element in a list of its parents children.
 
-* *elem*: 
-
-===
-
-<a name="jsonp" href="Util#wiki-jsonp">#</a>
-wb.__jsonp__(*url*, *callback*)
-
-Minimal support for jsonp, should probably be replaced by a better library ## Note: global variable wb is initialized in the HTML before any javascript files are loaded (in template/template.html)
-
-* *url*: 
-* *callback*: 
+* *elem*: The element in the list.
 
 ===
 
@@ -127,7 +117,7 @@ wb.__makeArray__(*arrayLike*)
 
 Turns an array-like into a true array.
 
-* *arrayLike*: 
+* *arrayLike*: The array-like to be converted to a true array.
 
 ===
 
@@ -136,8 +126,8 @@ wb.__matches__(*elem*, *selector*)
 
 Returns true if the element matches selector.
 
-* *elem*: 
-* *selector*: 
+* *elem*: The element to be checked.
+* *selector*: The selector to be compared with element.
 
 ===
 
@@ -146,8 +136,8 @@ wb.__overlap__(*elem1*, *elem2*)
 
 Returns the area of overlap between two elements.
 
-* *elem1*: 
-* *elem2*: 
+* *elem1*: The first element.
+* *elem2*: The second element.
 
 ===
 
@@ -156,8 +146,8 @@ wb.__overlapRect__(*r1*, *r2*)
 
 Returns the area of overlap between two rects.
 
-* *r1*: 
-* *r2*: 
+* *r1*: The first rectangle.
+* *r2*: The second rectangle.
 
 ===
 
@@ -166,8 +156,8 @@ wb.__reposition__(*elem*, *pos*)
 
 Moves an absolutely positioned element.
 
-* *elem*: 
-* *pos*: 
+* *elem*: The element to be moved.
+* *pos*: The new position for the element.
 
 ===
 
@@ -183,7 +173,7 @@ wb.__rect__(*elem*)
 
 Utility for calling `elem.getBoundingClientRect()`.
 
-* *elem*: 
+* *elem*: The element for calling `getBoundingClientRect`.
 
 ===
 
@@ -192,4 +182,4 @@ wb.__resize__(*elem*)
 
 Resizes a text input based on the length of its content.
 
-* *elem*: 
+* *elem*: The text input element to be resized.
