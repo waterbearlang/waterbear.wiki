@@ -13,6 +13,9 @@ with node using the command:
 
 once all of the dev dependency packages are installed continue to the next section.
 
+In order to create graphical tests for Waterbear, download and install Firefox if you do not already have it. Once you have a working Firefox, open up Firefox and go to [Selenium Downloads page](http://docs.seleniumhq.org/download/) and download the Selenium IDE Firefox plugin. This should prompt for a Firefox plugin installation that needs to be done. Once the Selenium IDE is installed, 
+you can now create Test cases that will mimic your movements if recorded.
+
 ## Mocha
 WaterBear uses [mocha](http://visionmedia.github.io/mocha/) as a JS testing framework.
 Mocha is simple and easy to use. Mocha is a javascript test framework that can be used for synchronous and asynchronous testing. All mocha test cases are run serially and in conjunction with Mocha we use assertion libraries like [chai](http://chaijs.com) and [sinon for stubs and spies](http://sinonjs.org).
@@ -73,6 +76,16 @@ or you can use
 
 inside the framework directory,
 which should work too.
+
+## Graphical Tests
+Using the Selenium IDE to test the graphical user interface requires for the user to begin recording their session for a test case, by clicking the red button on the top right as shown below.
+![Picture of Selenium IDE](http://imgur.com/Y3Wwti4.png)
+
+Once you have a test case recorded you can click on the file tab and click save as and save the test case in the framework/Selenium_tests directory with other test cases.
+
+To open a saved test case you can click on the "file" tab and go to the "open" option and select a test case from its respective directory.
+
+To run a test case you can click the green triangle button with a single dash to its right.
 
 ## Fixing Bugs
 
