@@ -20,7 +20,7 @@ Event.__on__(*elem*, *eventname*, *selector*, *handler*[, *onceOnly*])
 
 Attaches an event handler function for one or more events to the selected elements.
 
-* *elem*: The elements that will have the event attached.
+* *elem*: An element or a selector string that will have the event attached.
 * *eventname*: A string representing the event type to listen for.
 * *selector*: A selector that the handler executes on.
 * *handler*: A function to execute when the event is triggered.
@@ -33,7 +33,7 @@ Event.__once__(*elem*, *eventname*, *selector*, *handler*)
 
 Registers an event handler on the event target and removes it immediately after the event is fired.
 
-* *elem*: The elements that will have the event attached.
+* *elem*: An element or a selector that will have the event attached.
 * *eventname*: A string representing the event type to listen for once.
 * *selector*: A selector that the handler executes on
 * *handler*: A function to execute when the event is triggered.
@@ -45,6 +45,6 @@ Event.__trigger__(*elemOrSelector*, *eventname*, *data*)
 
 Executes all handlers and behaviors attached to the matched elements for the given event type.
 
-* *elemOrSelector*: The elements that will have the event triggered.
+* *elemOrSelector*: An element or a selector that will have the event triggered.
 * *eventname*: A string representing the event type to be triggered.
 * *data*: An object providing custom information about the event.
