@@ -70,7 +70,7 @@ There are two types of kNN blocks in Waterbear: unweighted and weighted. I'll fi
 
 The below unweighted kNN block can be found in the "Array" category of the block menu:
 
-![](http://i.imgur.com/lnRrppY)
+![](http://i.imgur.com/lnRrppY.png)
 
 The first socket (following "classify test point") calls for a Waterbear array containing the attribute vector of your test point (the unclassified flower in your hand in the aforementioned example). The second socket requires a value for the k parameter; an integer is expected, but floating point numbers are accepted, in which case the value used is the ceiling of the inputted k. 
 
@@ -87,7 +87,7 @@ With all sockets filled, the block is ready to be taken for a spin. When evaluat
 
 Finally, as promised, the weighted kNN block (below) shall be discussed.
 
-![](http://i.imgur.com/doxSRJ5)
+![](http://i.imgur.com/doxSRJ5.png)
 
 The only difference between this block and the unweighted kNN block is the way the algorithm takes the majority vote. The weighted kNN takes a _weighted majority vote_, i.e. the "votes" of each of the k nearest neighbors are scaled by their similarity score. In particular, since larger similarity scores are bad (as they correspond to a greater distance from the test point's attribute vector), the weighted kNN algorithm scales each vote by (1/similarity_score). For example, suppose k=4 and the k nearest neighbors to the flower in your hand are as follows:
 
