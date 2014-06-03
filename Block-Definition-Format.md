@@ -2,6 +2,29 @@
 
 Each block is a JSON object with several required attributes and some optional ones.
 
+```json
+{
+    "blockstep": "...",
+    "id":        "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "script":    "...",
+    "help":      "...",
+    "type":      "...",
+    "sockets": [
+        {
+            "name":  "...",
+            "type":  "...",
+            "value": "...",
+            "block": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+        }
+    ],
+    "locals": [
+        block
+    ],
+    "tags": [
+        "..."
+    ]
+}
+```
 ###blocktype
 
 This attribute is required; it specifies the type of block and must be one of the following:
