@@ -2,15 +2,17 @@
 waterbear
 ├── bin
 │   └── build
-├── dist
 ├── docs
-├── examples
+├── landing
 ├── languages
 │   ├── arduino
-│   ├── demo
 │   ├── javascript
-│   ├── minecraftjs
-│   └── processingjs
+│   │   ├── blocks
+│   │   ├── examples
+│   │   └── templates
+│   ├── node
+│   ├── processingjs
+│   └── scheme
 ├── lib
 ├── scripts
 ├── stylesheets
@@ -18,9 +20,9 @@ waterbear
 ```
 
 - `bin/`: Contains the node.js build script
-- `dist/`: Concatenated files used when serving website. These get generated with the `bin/build` command.
-- `examples/` - examples accessible by menu bar
+- `landing/`: Concatenated files used when serving website. These get generated with the `bin/build` command.
 - `languages/` - contains necessary data for waterbear to implement a language
+- `languages/{lang}/examples/` - examples accessible by menu bar
 - `lib/` - necessary libraries to build waterbear
 - `scripts/` - the heart of waterbear code
 - `stylesheets/` - stylesheets
