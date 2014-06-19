@@ -4,7 +4,7 @@ Each block is a JSON object with several required attributes and some optional o
 
 ```json
 {
-    "blockstep": "...",
+    "blocktype": "...",
     "id":        "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
     "script":    "...",
     "help":      "...",
