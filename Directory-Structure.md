@@ -3,7 +3,12 @@ waterbear
 ├── bin
 │   └── build
 ├── docs
+├── framework
+├── images
 ├── landing
+│   ├── images
+│   ├── javascripts
+│   └── stylesheets
 ├── languages
 │   ├── arduino
 │   ├── javascript
@@ -16,7 +21,8 @@ waterbear
 ├── lib
 ├── scripts
 ├── stylesheets
-└── template
+├── template
+└── test
 ```
 
 - `bin/`: Contains the node.js build script
