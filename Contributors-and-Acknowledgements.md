@@ -35,6 +35,26 @@
 * Lucas Q. Lopes [@casql](https://github.com/casql)
 * Cristian Hernandez-Blick [@crHz](https://github.com/crHz)
 
+## 2014 Open Academy Students
+
+* Nikhil Nathwani [@nikhilNathwani](https://github.com/nikhilNathwani)
+* [@yiting](https://github.com/yiting)
+* Yelim Kim [@usetheimpe](https://github.com/usetheimpe)
+* Wai Ho Leung [@whleung](https://github.com/whleung)
+* [@bombasticSlacks](https://github.com/bombasticSlacks)
+* Edward Chiou [@edchiou](https://github.com/edchiou)
+* Clyde Byrd [@ClydeByrdIII](https://github.com/ClydeByrdIII)
+* Tyler Hoffman [@tyhoff](https://github.com/tyhoff)
+* Stephanos Tsoucas [@nosman](https://github.com/nosman)
+* Alex Rodriguez [@aroduribe](https://github.com/aroduribe)
+
+## 2015 UCOSP Students
+
+* Caley Brock [@caleybrock](https://github.com/caleybrock)
+* Eddie Santos [@eddieantonio](https://github.com/eddieantonio)
+* Jarrett Spiker [@JarrettSpiker](https://github.com/JarrettSpiker)
+* Rachael Powley [@rpowley](https://github.com/rpowley)
+
 ## Mozilla Friends of Waterbear
 
 * Roland Tanglao [@rtanglao](https://github.com/rtanglao)
