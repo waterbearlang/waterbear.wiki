@@ -17,14 +17,3 @@ python -m http.server
 
 That will give you a webserver for static files, running by default on port 8000, so in your browser go to <http://localhost:8000/>
 
-### Develop
-
-The waterbear files are concatenated together, to minimize downloads and connections, so when you make changes to any of the files you will need to run the build step (which also validates the waterbear language scripts). Again, from the waterbear directory:
-
-```bash
-bin/build
-```
-
-If that step gives any errors, they will have to be addressed before progressing.
-
-> NOTE: The files in the `dist/` folder get overwritten each time `bin/build` is run.
