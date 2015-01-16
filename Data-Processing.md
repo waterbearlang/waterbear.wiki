@@ -1,3 +1,7 @@
+# OUTDATED: This page needs to be updated and does not reflect the current state of Waterbear.
+
+***
+
 Waterbear now has support for inputting local files (particularly CSV files) for data processing purposes. What follows is a run-down of exactly what capabilities this entails, and how they can be applied.
 
 **Table of Contents**
