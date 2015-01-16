@@ -1,3 +1,7 @@
+# OUTDATED: This page needs to be updated and does not reflect the current state of Waterbear.
+
+***
+
 Sprite
 
 An object for representing sprites in a game sense, which are drawn as a polygon and possess several characteristics such as speed and direction to allow for easy use.
