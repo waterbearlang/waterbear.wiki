@@ -1,3 +1,7 @@
+# OUTDATED: This page needs to be updated and does not reflect the current state of Waterbear.
+
+***
+
 > [Wiki](Home) ▸ **API Reference**
 
 This is the implementation of Waterbear. It pulls the libraries and the plugins together, implements the IDE and script writing, etc.
