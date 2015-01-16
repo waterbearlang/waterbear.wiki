@@ -1,3 +1,7 @@
+# OUTDATED: This page needs to be updated and does not reflect the current state of Waterbear.
+
+***
+
 <h3>To add a new language wrapper to waterbear, the following files and methods must be added:</h3>
 <p>In the following file names, replace "language" with your language name.</p>
 <h4>1. In the template directory, template/:</h4>
