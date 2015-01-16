@@ -1,3 +1,7 @@
+# OUTDATED: This page needs to be updated and does not reflect the current state of Waterbear.
+
+***
+
 > [Wiki](Home) ▸ [[API Reference]] ▸ **Util**
 
 Simple utility methods and helpers. Some jQuery-ish replacements.
