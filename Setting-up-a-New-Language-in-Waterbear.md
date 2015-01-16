@@ -1,3 +1,7 @@
+# OUTDATED: This page needs to be updated and does not reflect the current state of Waterbear.
+
+***
+
 ## Explanation
 This page is intended to help you to understand everything required for getting a new language with no Waterbear support running in Waterbear.
 
