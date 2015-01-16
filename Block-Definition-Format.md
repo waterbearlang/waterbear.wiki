@@ -1,3 +1,7 @@
+# OUTDATED: This page needs to be updated and does not reflect the current state of Waterbear.
+
+***
+
 ## Format of a Block
 
 Each block is a JSON object with several required attributes and some optional ones.
