@@ -24,3 +24,4 @@ Here is a list of other projects with goals and features similar to Waterbear.
 * Blockly: https://developers.google.com/blockly/
 * Snap (Build your own blocks): http://snap.berkeley.edu/ (A rewrite of Scratch in JavaScript)
 * 12Blocks: http://onerobot.org/products/12blocks/
+* Microsoft Touch Develop: https://www.touchdevelop.com/
