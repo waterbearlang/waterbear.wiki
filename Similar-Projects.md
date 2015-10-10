@@ -7,7 +7,7 @@ Here is a list of other projects with goals and features similar to Waterbear.
    Is a bit different approach with SVG and block more like starlogo.
    The API to implement a new block/language is a bit overwhelming, but the end result is fantastic, and 100% syntax error free! Google Engineer Neil Fraser commits daily. I think its a 20% project.
 * Tynker: http://www.tynker.com/ ($50 per course! No wonder they got $3.5 million in investment)
-* Beetle Blocks (play in 3D): beetleblocks.com/
+* Beetle Blocks (play in 3D): http://beetleblocks.com/
 * Lego Mindstorms (build toys and program them): http://mindstorms.lego.com/en-us/Default.aspx
 * Modkit: http://www.modk.it/editor/preview/ is very similar, but just for Arduino. They have some nice UX polish.
 * Scriptblocks: http://code.google.com/p/scriptblocks/ (this one has some different ux issues, but some nice things as well)
