@@ -5,7 +5,7 @@ Here is a list of other projects with goals and features similar to Waterbear.
 * Snap (Build your own blocks): http://snap.berkeley.edu/ (A rewrite of Scratch in JavaScript)
 * Blockly http://code.google.com/p/blockly/
    Is a bit different approach with SVG and block more like starlogo.
-   The API to implement a new block/language is a bit overwhelming, but the end result is fantastic, and 100% syntax error free! Google Engineer Neil Fraser commits daily. I think its a 20% project.
+   The API to implement a new block/language is a bit overwhelming, but the end result is fantastic, and 100% syntax error free!
 * Tinkerblocks: http://www.tinkerblocks.org/
 * TypeBlocks: http://www.tinkerblocks.org/typeblocks
 * TurtleBlocks: http://www.tinkerblocks.org/turtleblocks
