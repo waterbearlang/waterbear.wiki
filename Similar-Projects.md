@@ -6,6 +6,7 @@ Here is a list of other projects with goals and features similar to Waterbear.
 * Blockly http://code.google.com/p/blockly/
    Is a bit different approach with SVG and block more like starlogo.
    The API to implement a new block/language is a bit overwhelming, but the end result is fantastic, and 100% syntax error free!
+* Antimony: Something different, a visual graph-based (vs. block-based) language for CAD that looks very interesting. http://www.mattkeeter.com/projects/antimony/3/
 * Tinkerblocks: http://www.tinkerblocks.org/
 * TypeBlocks: http://www.tinkerblocks.org/typeblocks
 * TurtleBlocks: http://www.tinkerblocks.org/turtleblocks
